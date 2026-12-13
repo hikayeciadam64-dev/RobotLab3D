@@ -2,7 +2,7 @@
 
 **A 3D reinforcement learning sandbox for designing, training and observing physically simulated robots.**
 
-[English](#english) · [Türkçe](#türkçe) · [Download V37 snapshot (ZIP)](https://github.com/hikayeciadam64-dev/RobotLab3D/archive/refs/heads/main.zip)
+[English](#english) · [Türkçe](#türkçe) · [Download current V37 code and application (ZIP)](https://github.com/hikayeciadam64-dev/RobotLab3D/archive/refs/heads/main.zip)
 
 ![Version](https://img.shields.io/badge/version-V37-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)
@@ -82,6 +82,8 @@ This is an experimental project, not a validated robotics research benchmark. Th
 
 Potential future work includes English interface localization, reproducible builds, more environments and additional competitive game modes. These are not advertised as current V37 features.
 
+See [CHANGELOG.md](CHANGELOG.md) for version notes and [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
+
 Bug reports and suggestions are welcome in [GitHub Issues](https://github.com/hikayeciadam64-dev/RobotLab3D/issues). Please include the version, reproduction steps and relevant error output, without personal information.
 
 ---
@@ -126,9 +128,9 @@ Hata bildirimleri ve öneriler: [Issues](https://github.com/hikayeciadam64-dev/R
 
 ## License / Lisans
 
-The repository contains an [Apache License 2.0 text](LICENSE), [third-party notices](LICENSES_THIRD_PARTY.md), and the [raylib Zlib license](raylib-LICENSE.txt). The intended license scope for original RobotLab3D code is pending confirmation by the project owner. Third-party components retain their respective licenses.
+Original RobotLab3D source code, to the extent owned by the project's copyright holders and available for licensing, is licensed under the [Apache License 2.0](LICENSE). Third-party code and redistributed libraries retain their respective licenses; see [third-party notices](LICENSES_THIRD_PARTY.md) and the [raylib Zlib license](raylib-LICENSE.txt). This statement does not relicense third-party components or separately licensed assets.
 
-Depoda Apache-2.0 lisans metni, üçüncü taraf lisans bildirimleri ve raylib Zlib lisansı bulunmaktadır. RobotLab3D'nin özgün koduna uygulanacak lisansın kapsamı proje sahibi tarafından netleştirilecektir. Üçüncü taraf bileşenler kendi lisanslarına tabidir.
+RobotLab3D'nin hak sahiplerine ait ve lisanslanabilir özgün kaynak kodu [Apache License 2.0](LICENSE) kapsamında sunulur. Üçüncü taraf kodları, kütüphaneleri ve ayrı lisanslı varlıklar kendi lisanslarına tabidir; [üçüncü taraf bildirimleri](LICENSES_THIRD_PARTY.md) ve [raylib Zlib lisansı](raylib-LICENSE.txt) korunmuştur.
 
 ### Dependencies / Kullanılan kütüphaneler
 
