@@ -1,0 +1,34 @@
+# Local secrets and editor settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.vscode/
+.idea/
+# Build intermediates and temporary files
+*.o
+*.obj
+*.pdb
+*.ilk
+*.tmp
+build/
+CMakeFiles/
+CMakeCache.txt
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+# Runtime output (existing tracked snapshots are intentionally preserved)
+MUJOCO_LOG.TXT
+RobotLab30.csv
+ppo*-A.bin
+ppo*-B.bin
+gru*-A.bin
+gru*-B.bin
+archive*.bin
+trained*.bin
+evo*.bin
+*.rbt
