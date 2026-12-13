@@ -1,0 +1,14 @@
+V24 migration: live, record, Adam, locks and PPO counters preserved
+Stage changes 4. Different records -> identical live weights, Adam and RNG for all four.
+All four cross old reset thresholds without rollback; exploration bounded.
+V25 models and statistics reloaded exactly.
+4 workers, PPO, load and save OK (365380 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+Lane centers OK
+Insan all four wall impacts OK
+Kopek all four wall impacts OK
+Bocek all four wall impacts OK
+Serce all four wall impacts OK
+History data: empty and 125 samples, four robots, rolling 100, finite plot coordinates OK.

@@ -1,0 +1,145 @@
+<mujoco>
+  <compiler angle="radian" />
+  <option timestep="0.004" integrator="implicitfast" iterations="22" gravity="0 0 -9.81" />
+  <default>
+    <geom friction="1.1 .01 .001" contype="2" conaffinity="1" solref=".012 1" />
+    <joint damping=".6" armature=".018" />
+  </default>
+  <worldbody>
+    <geom name="ground" type="plane" size="0 0 .1" contype="1" conaffinity="30" />
+    <geom name="rail_end" type="box" pos="0 108.55 1.5" size="6.8 .25 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_back" type="box" pos="0 -6.55 1.5" size="6.8 .25 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_east" type="box" pos="6.55 51 1.5" size=".25 57.8 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_west" type="box" pos="-6.55 51 1.5" size=".25 57.8 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <body pos="3.75 0 .373">
+      <freejoint />
+      <geom name="3_torso0" pos="0 -.018 .068" size=".166 .208 .148" type="box" mass="2.12" group="0" contype="16" conaffinity="15" />
+      <body pos="-0.099 0 0">
+        <joint name="3_Hip0X" axis="1 0 0" range="-1.1 1.1" armature=".0025" damping=".12" />
+        <joint name="3_Hip0Y" axis="0 1 0" range="-1.1 1.1" armature=".0025" damping=".12" />
+        <joint name="3_Hip0Z" axis="0 0 1" range="-1.1 1.1" armature=".0025" damping=".12" />
+        <geom name="3_upper0" fromto="0 0 0 0 .062 -.128" size=".047" type="capsule" mass=".34" group="0" contype="16" conaffinity="15" />
+        <body pos="0 .062 -.128">
+          <joint name="3_Knee0X" axis="1 0 0" range="-1.9 .66" armature=".0025" damping=".12" />
+          <geom name="3_lower0" fromto="0 0 0 0 -.106 -.11" size=".031" type="capsule" mass=".19" group="2" contype="16" conaffinity="15" />
+          <body pos="0 -.106 -.11">
+            <joint name="3_Hock0X" axis="1 0 0" range="-.8 1.8" armature=".0025" damping=".12" />
+            <geom name="3_shin0" fromto="0 0 0 0 .044 -.096" size=".024" type="capsule" mass=".12" group="1" contype="16" conaffinity="15" />
+            <body pos="0 .044 -.096">
+              <joint name="3_Toe0X" axis="1 0 0" range="-0.94 0.94" armature=".0025" damping=".12" />
+              <joint name="3_Toe0Y" axis="0 1 0" range="-0.94 0.94" armature=".0025" damping=".12" />
+              <geom name="3_foot0" pos="0 .022 -.009" size=".069 .128 .026" type="box" mass="0.14" group="1" contype="16" conaffinity="15" />
+              <geom name="3_foot0_claw-1" contype="16" conaffinity="15" pos="-0.043 .121 -.004" size=".012 .041 .014" mass="0.004" type="box" group="1" />
+              <geom name="3_foot0_claw0" contype="16" conaffinity="15" pos="0.0 .121 -.004" size=".012 .041 .014" mass="0.004" type="box" group="1" />
+              <geom name="3_foot0_claw1" contype="16" conaffinity="15" pos="0.043 .121 -.004" size=".012 .041 .014" mass="0.004" type="box" group="1" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body pos="-0.157 .047 .135">
+        <joint name="3_Wing0Y" axis="0 1 0" range="-1.48 1.48" armature=".0025" damping=".12" />
+        <joint name="3_Wing0Z" axis="0 0 1" range="-1.48 1.48" armature=".0025" damping=".12" />
+        <joint name="3_Wing0X" axis="1 0 0" range="-1.48 1.48" armature=".0025" damping=".12" />
+        <geom name="3_wing0" pos="-0.052 -.084 0" size=".082 .156 .047" type="box" mass="0.152" group="0" contype="16" conaffinity="15" />
+        <body pos="-0.082 -.16 0">
+          <joint name="3_Tip0Y" axis="0 1 0" range="-1.6 1.6" armature=".0025" damping=".12" />
+          <geom name="3_tip0" pos="-0.024 -.058 -.01" size=".069 .134 .035" type="box" mass="0.07" group="2" contype="16" conaffinity="15" />
+        </body>
+        <geom name="3_stripe0" contype="16" conaffinity="15" pos="-0.091 -.112 .041" size=".051 .092 .014" mass="0.008" type="box" group="2" />
+      </body>
+      <body pos="0.099 0 0">
+        <joint name="3_Hip1X" axis="1 0 0" range="-1.1 1.1" armature=".0025" damping=".12" />
+        <joint name="3_Hip1Y" axis="0 1 0" range="-1.1 1.1" armature=".0025" damping=".12" />
+        <joint name="3_Hip1Z" axis="0 0 1" range="-1.1 1.1" armature=".0025" damping=".12" />
+        <geom name="3_upper1" fromto="0 0 0 0 .062 -.128" size=".047" type="capsule" mass=".34" group="0" contype="16" conaffinity="15" />
+        <body pos="0 .062 -.128">
+          <joint name="3_Knee1X" axis="1 0 0" range="-1.9 .66" armature=".0025" damping=".12" />
+          <geom name="3_lower1" fromto="0 0 0 0 -.106 -.11" size=".031" type="capsule" mass=".19" group="2" contype="16" conaffinity="15" />
+          <body pos="0 -.106 -.11">
+            <joint name="3_Hock1X" axis="1 0 0" range="-.8 1.8" armature=".0025" damping=".12" />
+            <geom name="3_shin1" fromto="0 0 0 0 .044 -.096" size=".024" type="capsule" mass=".12" group="1" contype="16" conaffinity="15" />
+            <body pos="0 .044 -.096">
+              <joint name="3_Toe1X" axis="1 0 0" range="-0.94 0.94" armature=".0025" damping=".12" />
+              <joint name="3_Toe1Y" axis="0 1 0" range="-0.94 0.94" armature=".0025" damping=".12" />
+              <geom name="3_foot1" pos="0 .022 -.009" size=".069 .128 .026" type="box" mass="0.14" group="1" contype="16" conaffinity="15" />
+              <geom name="3_foot1_claw-1" contype="16" conaffinity="15" pos="-0.043 .121 -.004" size=".012 .041 .014" mass="0.004" type="box" group="1" />
+              <geom name="3_foot1_claw0" contype="16" conaffinity="15" pos="0.0 .121 -.004" size=".012 .041 .014" mass="0.004" type="box" group="1" />
+              <geom name="3_foot1_claw1" contype="16" conaffinity="15" pos="0.043 .121 -.004" size=".012 .041 .014" mass="0.004" type="box" group="1" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body pos="0.157 .047 .135">
+        <joint name="3_Wing1Y" axis="0 1 0" range="-1.48 1.48" armature=".0025" damping=".12" />
+        <joint name="3_Wing1Z" axis="0 0 1" range="-1.48 1.48" armature=".0025" damping=".12" />
+        <joint name="3_Wing1X" axis="1 0 0" range="-1.48 1.48" armature=".0025" damping=".12" />
+        <geom name="3_wing1" pos="0.052 -.084 0" size=".082 .156 .047" type="box" mass="0.152" group="0" contype="16" conaffinity="15" />
+        <body pos="0.082 -.16 0">
+          <joint name="3_Tip1Y" axis="0 1 0" range="-1.6 1.6" armature=".0025" damping=".12" />
+          <geom name="3_tip1" pos="0.024 -.058 -.01" size=".069 .134 .035" type="box" mass="0.07" group="2" contype="16" conaffinity="15" />
+        </body>
+        <geom name="3_stripe1" contype="16" conaffinity="15" pos="0.091 -.112 .041" size=".051 .092 .014" mass="0.008" type="box" group="2" />
+      </body>
+      <body pos="0 .098 .165">
+        <joint name="3_NeckX" axis="1 0 0" range="-0.85 0.85" armature=".0025" damping=".12" />
+        <joint name="3_NeckY" axis="0 1 0" range="-0.85 0.85" armature=".0025" damping=".12" />
+        <joint name="3_NeckZ" axis="0 0 1" range="-0.85 0.85" armature=".0025" damping=".12" />
+        <geom name="3_neck" fromto="0 0 0 0 .042 .094" size=".082" type="capsule" mass=".12" group="0" contype="16" conaffinity="15" />
+        <body pos="0 .042 .094">
+          <joint name="3_HeadX" axis="1 0 0" range="-1.25 1.25" armature=".0025" damping=".12" />
+          <joint name="3_HeadZ" axis="0 0 1" range="-1.25 1.25" armature=".0025" damping=".12" />
+          <geom name="3_head" pos="0 .02 .009" size=".145 .128 .118" type="box" mass="0.5" group="0" contype="16" conaffinity="15" />
+          <geom name="3_nose" pos="0 .178 -.015" size=".048 .052 .023" type="box" mass="0.045" group="0" contype="16" conaffinity="15" />
+          <geom name="3_eye-1" pos="-.076 .153 .02" size=".024 .012 .033" type="box" mass="0.009" group="1" contype="16" conaffinity="15" />
+          <geom name="3_eye1" pos=".076 .153 .02" size=".024 .012 .033" type="box" mass="0.009" group="1" contype="16" conaffinity="15" />
+          <geom name="3_cap" contype="16" conaffinity="15" pos="0 .012 .118" size=".151 .144 .029" mass="0.053" type="box" group="2" />
+          <geom name="3_bib" contype="16" conaffinity="15" pos="0 .123 -.073" size=".003 .003 .003" mass="0.028" type="box" group="1" />
+          <geom name="3_glint-1" contype="16" conaffinity="15" pos="-0.104 .151 .038" size=".003 .003 .003" mass="0.001" type="box" group="1" />
+          <geom name="3_cheek-1" contype="16" conaffinity="15" pos="-0.128 .066 -.025" size=".003 .003 .003" mass="0.005" type="box" group="2" />
+          <geom name="3_glint1" contype="16" conaffinity="15" pos="0.104 .151 .038" size=".003 .003 .003" mass="0.001" type="box" group="1" />
+          <geom name="3_cheek1" contype="16" conaffinity="15" pos="0.128 .066 -.025" size=".003 .003 .003" mass="0.005" type="box" group="2" />
+        </body>
+      </body>
+      <body pos="0 -.215 .101">
+        <joint name="3_TailX" axis="1 0 0" range="-0.98 0.98" armature=".0025" damping=".12" />
+        <joint name="3_TailZ" axis="0 0 1" range="-0.98 0.98" armature=".0025" damping=".12" />
+        <geom name="3_tail" pos="0 -.108 .026" size="0.0648 0.1384 0.0256" type="box" mass="0.24" group="0" contype="16" conaffinity="15" euler="-.23 0 0" />
+      </body>
+      <geom name="3_torso_belly" contype="16" conaffinity="15" pos="0 .089 .044" size="0.124 0.1312 0.1152" mass="0.28" type="box" group="0" />
+      <geom name="3_torso_back" contype="16" conaffinity="15" pos="0 -.144 .125" size="0.1168 0.1376 0.0792" mass="0.19" type="box" group="2" />
+    </body>
+  </worldbody>
+  <actuator>
+    <position joint="3_Hip0X" kp="100" kv="2.9000000000000004" forcerange="-100 100" />
+    <position joint="3_Hip0Y" kp="100" kv="2.9000000000000004" forcerange="-100 100" />
+    <position joint="3_Hip0Z" kp="100" kv="2.9000000000000004" forcerange="-100 100" />
+    <position joint="3_Knee0X" kp="90" kv="2.6100000000000003" forcerange="-90 90" />
+    <position joint="3_Hock0X" kp="70" kv="2.0300000000000002" forcerange="-70 70" />
+    <position joint="3_Toe0X" kp="52" kv="1.508" forcerange="-52 52" />
+    <position joint="3_Toe0Y" kp="52" kv="1.508" forcerange="-52 52" />
+    <position joint="3_Wing0Y" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_Wing0Z" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_Wing0X" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_Tip0Y" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_Hip1X" kp="100" kv="2.9000000000000004" forcerange="-100 100" />
+    <position joint="3_Hip1Y" kp="100" kv="2.9000000000000004" forcerange="-100 100" />
+    <position joint="3_Hip1Z" kp="100" kv="2.9000000000000004" forcerange="-100 100" />
+    <position joint="3_Knee1X" kp="90" kv="2.6100000000000003" forcerange="-90 90" />
+    <position joint="3_Hock1X" kp="70" kv="2.0300000000000002" forcerange="-70 70" />
+    <position joint="3_Toe1X" kp="52" kv="1.508" forcerange="-52 52" />
+    <position joint="3_Toe1Y" kp="52" kv="1.508" forcerange="-52 52" />
+    <position joint="3_Wing1Y" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_Wing1Z" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_Wing1X" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_Tip1Y" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_NeckX" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_NeckY" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_NeckZ" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_HeadX" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_HeadZ" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_TailX" kp="14" kv="0.406" forcerange="-14 14" />
+    <position joint="3_TailZ" kp="14" kv="0.406" forcerange="-14 14" />
+  </actuator>
+  <contact>
+    </contact>
+</mujoco>

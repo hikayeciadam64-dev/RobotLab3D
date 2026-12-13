@@ -1,0 +1,74 @@
+ROBOT LAB 3D   /   V34    •    Test notları
+
+Windows x64 için derlendi. Testler Linux üzerinde aynı fizik ve öğrenme kaynaklarıyla ve MuJoCo 3.3.7 ile çalıştırıldı. Arayüzün 3B atölye, pist, menü, laboratuvar, geçmiş ve ağ ekranları ekran dışı OpenGL ile kontrol edildi. Windows üzerinde başlatma ve fare etkileşimleri sınanmadı. İmza yerel oluşturulan sertifikayla doğrulandı. Bu işlem Microsoft güven onayı sağlamaz.
+
+Sisyphos denemelerinde tohum 611 ve 40 eğitim güncellemesi kullanıldı. Yalnızca küre eğitildi. Sonra onun rekor modeli, diğer beş robotun başlangıç modelleriyle birlikte 60 saniye sınırında denendi. Bunlar birer koşunun sonuçlarıdır. Süreler her eğitimde değişir. Testlerde kullanılan ağlar pakete konmadı.
+
+V32 ve V33 için her iki öğrenme seçeneğinde örnek kayıtlar oluşturuldu ve içe aktarıldı. Önceki ağırlıklar, optimizasyon verisi, kilitler ve geçmiş karşılaştırıldı. Bunlar test kayıtlarıdır.
+
+ATÖLYE • PPO
+8 legs + 3 tails, 36 motors, 12.000 kg; neutral start -0.000000 m
+Custom contact with each built-in racer and four rails OK
+Live custom body: 10 supports (bitset), 130.94 J
+Independent updates: 3; optimizer steps 72
+Switch, detach, resume, RBT round trip OK
+Custom robot in 8 terrains and 3 experiments OK
+Legless and max 41 outputs OK
+7 simultaneous learners, 7-way race, invalid input rejection OK
+
+ATÖLYE • PPO + GRU
+8 legs + 3 tails, 36 motors, 12.000 kg; neutral start -0.000000 m
+Custom contact with each built-in racer and four rails OK
+Live custom body: 3 supports (bitset), 128.51 J
+Independent updates: 3; optimizer steps 45
+Switch, detach, resume, RBT round trip OK
+Custom robot in 8 terrains and 3 experiments OK
+Legless and max 41 outputs OK
+7 simultaneous learners, 7-way race, invalid input rejection OK
+
+SISYPHOS • PPO
+4 s neutral control drift 0.00061926 m
+Contact vs all 5 other bodies OK
+Rank and 100m finish OK
+Seed 611 update 1, eval distance 0.318 m, peak 0.318 m, next trial 4s
+Seed 611 update 10, eval distance 1.815 m, peak 1.815 m, next trial 4s
+Seed 611 update 20, eval distance 32.121 m, peak 32.121 m, next trial 24s
+Seed 611 update 30, eval distance 100.000 m, peak 100.000 m, next trial 40s
+Seed 611 update 40, eval distance 100.000 m, peak 100.000 m, next trial 34s
+60s mixed arena, orb 100.000 m, work 629.96 J, elapsed 29.116 s, collisions 2
+
+SISYPHOS • PPO + GRU
+4 s neutral control drift 0.00061926 m
+Contact vs all 5 other bodies OK
+Rank and 100m finish OK
+Seed 611 update 1, eval distance 0.637 m, peak 0.637 m, next trial 4s
+Seed 611 update 10, eval distance 3.566 m, peak 3.566 m, next trial 6s
+Seed 611 update 20, eval distance 3.901 m, peak 19.654 m, next trial 12s
+Seed 611 update 30, eval distance 1.518 m, peak 33.979 m, next trial 20s
+Seed 611 update 40, eval distance 53.874 m, peak 53.874 m, next trial 20s
+60s mixed arena, orb 100.000 m, work 888.39 J, elapsed 33.660 s, collisions 1
+
+BARİYERLER
+Lane centers OK
+Atlas all four wall impacts OK
+Kerberos all four wall impacts OK
+Khepri all four wall impacts OK
+Phoenix all four wall impacts OK
+Ouroboros all four wall impacts OK
+Sisyphos all four wall impacts OK
+
+DENEYLER
+48 physical variants and snapshots OK
+13 snapshot ring preserved first and newest
+Archive replay, seeded PPO, evolution, reload, standard state isolation and resume OK
+
+KAYITLAR
+6 workers, PPO, load and save OK (639492 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+
+ppo32-A.bin   V34 import of all learner weights, optimizer, freeze mask and history OK
+gru32-A.bin   V34 import of all learner weights, optimizer, freeze mask and history OK
+ppo33-A.bin   V34 import of all learner weights, optimizer, freeze mask and history OK
+gru33-A.bin   V34 import of all learner weights, optimizer, freeze mask and history OK

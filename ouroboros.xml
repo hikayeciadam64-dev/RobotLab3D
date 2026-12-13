@@ -1,0 +1,125 @@
+<mujoco>
+  <compiler angle="radian" />
+  <option timestep="0.004" integrator="implicitfast" iterations="22" gravity="0 0 -9.81" />
+  <default>
+    <geom friction="1.1 .01 .001" contype="2" conaffinity="1" solref=".012 1" />
+    <joint damping=".6" armature=".018" />
+  </default>
+  <worldbody>
+    <geom name="ground" type="plane" size="0 0 .1" contype="1" conaffinity="62" />
+    <geom name="rail_end" type="box" pos="0 108.55 1.5" size="6.8 .25 1.6" contype="1" conaffinity="62" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_back" type="box" pos="0 -6.55 1.5" size="6.8 .25 1.6" contype="1" conaffinity="62" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_east" type="box" pos="6.55 51 1.5" size=".25 57.8 1.6" contype="1" conaffinity="62" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_west" type="box" pos="-6.55 51 1.5" size=".25 57.8 1.6" contype="1" conaffinity="62" friction=".55 .01 .001" solref=".009 1" />
+    <body name="link0" pos="0 1.1458333333333 0.08800">
+      <freejoint />
+      <geom name="4_seg0" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+      <site name="jaw" pos="0 0.1041666666667 0" size=".01" />
+      <body name="link1" pos="0 -0.2083333333333 0.00000">
+        <joint name="s01_pitch" axis="1 0 0" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+        <joint name="s01_yaw" axis="0 0 1" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+        <joint name="s01_roll" axis="0 1 0" pos="0 0.1041666666667 0" range="-1.25 1.25" damping=".16" armature=".003" />
+        <geom name="4_seg1" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+        <body name="link2" pos="0 -0.2083333333333 0.00000">
+          <joint name="s02_pitch" axis="1 0 0" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+          <joint name="s02_yaw" axis="0 0 1" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+          <joint name="s02_roll" axis="0 1 0" pos="0 0.1041666666667 0" range="-1.25 1.25" damping=".16" armature=".003" />
+          <geom name="4_seg2" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+          <body name="link3" pos="0 -0.2083333333333 0.00000">
+            <joint name="s03_pitch" axis="1 0 0" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+            <joint name="s03_yaw" axis="0 0 1" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+            <joint name="s03_roll" axis="0 1 0" pos="0 0.1041666666667 0" range="-1.25 1.25" damping=".16" armature=".003" />
+            <geom name="4_seg3" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+            <body name="link4" pos="0 -0.2083333333333 0.00000">
+              <joint name="s04_pitch" axis="1 0 0" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+              <joint name="s04_yaw" axis="0 0 1" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+              <joint name="s04_roll" axis="0 1 0" pos="0 0.1041666666667 0" range="-1.25 1.25" damping=".16" armature=".003" />
+              <geom name="4_seg4" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+              <body name="link5" pos="0 -0.2083333333333 0.00000">
+                <joint name="s05_pitch" axis="1 0 0" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                <joint name="s05_yaw" axis="0 0 1" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                <joint name="s05_roll" axis="0 1 0" pos="0 0.1041666666667 0" range="-1.25 1.25" damping=".16" armature=".003" />
+                <geom name="4_seg5" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+                <body name="link6" pos="0 -0.2083333333333 0.00000">
+                  <joint name="s06_pitch" axis="1 0 0" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                  <joint name="s06_yaw" axis="0 0 1" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                  <joint name="s06_roll" axis="0 1 0" pos="0 0.1041666666667 0" range="-1.25 1.25" damping=".16" armature=".003" />
+                  <geom name="4_seg6" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+                  <body name="link7" pos="0 -0.2083333333333 0.00000">
+                    <joint name="s07_pitch" axis="1 0 0" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                    <joint name="s07_yaw" axis="0 0 1" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                    <joint name="s07_roll" axis="0 1 0" pos="0 0.1041666666667 0" range="-1.25 1.25" damping=".16" armature=".003" />
+                    <geom name="4_seg7" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+                    <body name="link8" pos="0 -0.2083333333333 0.00000">
+                      <joint name="s08_pitch" axis="1 0 0" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                      <joint name="s08_yaw" axis="0 0 1" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                      <joint name="s08_roll" axis="0 1 0" pos="0 0.1041666666667 0" range="-1.25 1.25" damping=".16" armature=".003" />
+                      <geom name="4_seg8" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+                      <body name="link9" pos="0 -0.2083333333333 0.00000">
+                        <joint name="s09_pitch" axis="1 0 0" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                        <joint name="s09_yaw" axis="0 0 1" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                        <joint name="s09_roll" axis="0 1 0" pos="0 0.1041666666667 0" range="-1.25 1.25" damping=".16" armature=".003" />
+                        <geom name="4_seg9" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+                        <body name="link10" pos="0 -0.2083333333333 0.00000">
+                          <joint name="s10_pitch" axis="1 0 0" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                          <joint name="s10_yaw" axis="0 0 1" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                          <joint name="s10_roll" axis="0 1 0" pos="0 0.1041666666667 0" range="-1.25 1.25" damping=".16" armature=".003" />
+                          <geom name="4_seg10" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+                          <body name="link11" pos="0 -0.2083333333333 0.00000">
+                            <joint name="s11_pitch" axis="1 0 0" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                            <joint name="s11_yaw" axis="0 0 1" pos="0 0.1041666666667 0" range="-1.18 1.18" damping=".16" armature=".003" />
+                            <joint name="s11_roll" axis="0 1 0" pos="0 0.1041666666667 0" range="-1.25 1.25" damping=".16" armature=".003" />
+                            <geom name="4_seg11" type="capsule" fromto="0 -.019166667 0 0 .019166667 0" size=".085" mass=".31" friction=".92 .002 .0002" contype="32" conaffinity="63" />
+                            <site name="socket" pos="0 -0.1041666666667 0" size=".01" />
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position joint="s01_pitch" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s01_yaw" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s01_roll" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s02_pitch" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s02_yaw" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s02_roll" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s03_pitch" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s03_yaw" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s03_roll" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s04_pitch" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s04_yaw" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s04_roll" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s05_pitch" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s05_yaw" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s05_roll" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s06_pitch" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s06_yaw" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s06_roll" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s07_pitch" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s07_yaw" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s07_roll" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s08_pitch" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s08_yaw" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s08_roll" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s09_pitch" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s09_yaw" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s09_roll" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s10_pitch" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s10_yaw" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s10_roll" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s11_pitch" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s11_yaw" kp="12" kv=".32" forcerange="-6 6" />
+    <position joint="s11_roll" kp="12" kv=".32" forcerange="-6 6" />
+  </actuator>
+  <equality>
+    <connect name="latch" site1="jaw" site2="socket" active="false" solref=".014 1" />
+  </equality>
+</mujoco>

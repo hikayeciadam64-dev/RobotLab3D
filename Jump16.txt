@@ -1,0 +1,4 @@
+Insan rise 0.084m flight 0.200s upright 1 rest 0
+Kopek rise 0.109m flight 0.244s upright 1 rest 0
+Bocek rise 0.155m flight 0.316s upright 1 rest 0
+Kus rise 0.063m flight 0.152s upright 1 rest 0

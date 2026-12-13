@@ -1,0 +1,130 @@
+V32 | Linux | MuJoCo 3.3.7 | tests in isolated folders
+A manually arranged ring is a latch test only. No trained weights are shipped.
+
+--- mig32
+a6225a720004db2d6ca9b792949c9ce34a38c1495110c5658d6667abb6317c21  ppo25-A.bin
+V31 -> V32 identical weights/optimizer/history for 4, race import, fresh 5th and V32 reload OK
+a6225a720004db2d6ca9b792949c9ce34a38c1495110c5658d6667abb6317c21  ppo25-A.bin
+ef834109ae19cd32d48845f84168484bc825034c2eac12c5a8d1ae250c192618  ppo32-A.bin
+
+--- mig32g
+6fac430fc017b3b3f9f12a1e0c6b22965b06d453bf9ee5dfb2790d0b6fec609f  gru27-A.bin
+V31 -> V32 identical weights/optimizer/history for 4, race import, fresh 5th and V32 reload OK
+6fac430fc017b3b3f9f12a1e0c6b22965b06d453bf9ee5dfb2790d0b6fec609f  gru27-A.bin
+d50d5b4613f3428cbee44f4e0931b3fea2f916b785a2135c97a16a5fadf855e0  gru32-A.bin
+
+--- res32checkpoint_test
+5 workers, PPO, load and save OK (456720 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+
+--- ck32g
+5 workers, PPO, load and save OK (4498960 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+
+--- res32rail_test
+Lane centers OK
+Atlas all four wall impacts OK
+Kerberos all four wall impacts OK
+Khepri all four wall impacts OK
+Phoenix all four wall impacts OK
+Ouroboros all four wall impacts OK
+
+--- par32
+Standard: V25 loaded
+5 concurrent environments: 1.380 seconds
+10 concurrent environments: 1.585 seconds
+Identical training result with 5 and 10 environments
+Telemetry finite. Reset clears episodic state.
+
+--- par32g
+block 0 derivative 0.00527482 numerical 0.00527439
+block 1 derivative -0.00106952 numerical -0.00106947
+block 2 derivative -0.00022949 numerical -0.00022879
+block 3 derivative -0.00753091 numerical -0.00753067
+block 4 derivative 1.00000000 numerical 1.00000000
+5 concurrent environments: 2.026 seconds
+10 concurrent environments: 1.233 seconds
+Identical training result with 5 and 10 environments
+Telemetry finite. Reset clears episodic state.
+
+--- res32test30
+40 physical variants and snapshots OK
+13 snapshot ring preserved first and newest
+Archive replay, seeded PPO, evolution, reload, standard state isolation and resume OK
+
+--- res32test30g
+40 physical variants and snapshots OK
+13 snapshot ring preserved first and newest
+Archive replay, seeded PPO, evolution, reload, standard state isolation and resume OK
+
+--- move32
+world 174 axes 209 positions, COM 0.00000000, gap 2.500000
+ring gap 0.0000000
+port error after 1 second 0.006485
+self contact and support, roll/pitch/yaw and latch on/off OK
+Atlas hit 127
+Kerberos hit 127
+Khepri hit 127
+Phoenix hit 127
+All four snake vs robot collisions OK
+Finish and standings based on snake COM OK
+PPO 5, last 0.0010 m, peak 0.4421 m
+PPO 10, last 0.0608 m, peak 0.4421 m
+PPO 15, last 0.1486 m, peak 0.4421 m
+PPO 20, last -0.0478 m, peak 0.4421 m
+PPO 25, last 0.0043 m, peak 0.4421 m
+PPO 30, last 0.2339 m, peak 0.4421 m
+PPO 35, last -0.1610 m, peak 0.4421 m
+
+--- move32g
+world 174 axes 209 positions, COM 0.00000000, gap 2.500000
+ring gap 0.0000000
+port error after 1 second 0.006485
+self contact and support, roll/pitch/yaw and latch on/off OK
+Atlas hit 127
+Kerberos hit 127
+Khepri hit 127
+Phoenix hit 127
+All four snake vs robot collisions OK
+Finish and standings based on snake COM OK
+PPO 5, last -0.0773 m, peak 0.2104 m
+PPO 10, last -0.1368 m, peak 0.2104 m
+PPO 15, last 0.3174 m, peak 0.3347 m
+PPO 20, last 0.2088 m, peak 0.3347 m
+PPO 25, last 0.1013 m, peak 0.3347 m
+PPO 30, last 0.1536 m, peak 0.4338 m
+PPO 35, last 0.0943 m, peak 0.4338 m
+
+--- long32log
+world 174 axes 209 positions, COM 0.00000000, gap 2.500000
+ring gap 0.0000000
+port error after 1 second 0.006485
+self contact and support, roll/pitch/yaw and latch on/off OK
+Atlas hit 127
+Kerberos hit 127
+Khepri hit 127
+Phoenix hit 127
+All four snake vs robot collisions OK
+Finish and standings based on snake COM OK
+PPO 20, last -0.0478 m, peak 0.4421 m
+PPO 40, last 0.2837 m, peak 1.3920 m
+PPO 60, last 0.5887 m, peak 1.3920 m
+PPO 80, last 0.2665 m, peak 1.3920 m
+PPO 100, last 0.7845 m, peak 1.3920 m
+PPO 120, last 0.6516 m, peak 1.3920 m
+PPO 140, last 0.2318 m, peak 1.3920 m
+PPO 160, last 1.4243 m, peak 2.3747 m
+PPO 180, last -0.3245 m, peak 8.7941 m
+PPO 200, last -0.9242 m, peak 8.7941 m
+
+--- sign32log
+Succeeded
+
+Signature verification: ok
+
+Number of verified signatures: 1
+Succeeded

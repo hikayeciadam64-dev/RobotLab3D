@@ -1,0 +1,69 @@
+ROBOT LAB 3D   /   V36
+
+Linux üzerinde MuJoCo 3.3.7 ile fizik, eğitim ve kayıt denemeleri yapıldı. Atölye ve pist çizimleri ekran dışı OpenGL ile kontrol edildi. Arayüz girdileri otomatik olarak verildi. Testlerde örnek kayıtlar kullanıldı. Windows x64 uygulaması derlendi. Yerel sertifikayla dosya imzası doğrulandı. Windows üzerinde başlatılmadı. SmartScreen uyarısı çıkabilir.
+
+PPO
+6 lanes, 18.0 m wide, 123 geoms, 177 motors. Start, rail, edge OK
+7 lanes, 21.0 m wide, 138 geoms, 191 motors. Start, rail, edge OK
+8 lanes, 24.0 m wide, 153 geoms, 205 motors. Start, rail, edge OK
+9 lanes, 27.0 m wide, 168 geoms, 219 motors. Start, rail, edge OK
+10 lanes, 30.0 m wide, 183 geoms, 233 motors. Start, rail, edge OK
+All 10 trained
+Visual-only updates, file IO and unchanged training OK
+9 lanes, 27.0 m wide, 168 geoms, 219 motors. Start, rail, edge OK
+9 lanes, 27.0 m wide, 168 geoms, 219 motors. Start, rail, edge OK
+Remove, reattach, archive, restore OK
+
+PPO + GRU
+6 lanes, 18.0 m wide, 123 geoms, 177 motors. Start, rail, edge OK
+7 lanes, 21.0 m wide, 138 geoms, 191 motors. Start, rail, edge OK
+8 lanes, 24.0 m wide, 153 geoms, 205 motors. Start, rail, edge OK
+9 lanes, 27.0 m wide, 168 geoms, 219 motors. Start, rail, edge OK
+10 lanes, 30.0 m wide, 183 geoms, 233 motors. Start, rail, edge OK
+All 10 trained
+Visual-only updates, file IO and unchanged training OK
+9 lanes, 27.0 m wide, 168 geoms, 219 motors. Start, rail, edge OK
+9 lanes, 27.0 m wide, 168 geoms, 219 motors. Start, rail, edge OK
+Remove, reattach, archive, restore OK
+
+TEMAS VE ESTETİK
+Four 41-motor custom racers, pair collisions OK
+All 10 racers hit both expanded side rails and incur off-track penalties
+Identical qpos after 280 simulation steps with cosmetic changes
+
+BARİYERLER
+Lane centers OK
+Atlas all four wall impacts OK
+Kerberos all four wall impacts OK
+Khepri all four wall impacts OK
+Phoenix all four wall impacts OK
+Ouroboros all four wall impacts OK
+Sisyphos all four wall impacts OK
+
+OCTA
+8 legs + 3 tails, 36 motors, 12.000 kg; neutral start -0.000000 m
+Custom contact with each built-in racer and four rails OK
+Live custom body: 10 supports (bitset), 130.94 J
+Independent updates: 3; optimizer steps 72
+Switch, detach, resume, RBT round trip OK
+Custom robot in 8 terrains and 3 experiments OK
+Legless and max 41 outputs OK
+7 simultaneous learners, 7-way race, invalid input rejection OK
+
+OCTA + GRU
+8 legs + 3 tails, 36 motors, 12.000 kg; neutral start -0.000000 m
+Custom contact with each built-in racer and four rails OK
+Live custom body: 3 supports (bitset), 128.51 J
+Independent updates: 3; optimizer steps 45
+Switch, detach, resume, RBT round trip OK
+Custom robot in 8 terrains and 3 experiments OK
+Legless and max 41 outputs OK
+7 simultaneous learners, 7-way race, invalid input rejection OK
+
+ARAYÜZ
+Lane markers, card order, width, start and centered artwork OK
+Appearance: 2 palettes and 4 controls preserved model and profile
+Slot removal, adding an outside lane, template arrows and stance controls OK
+
+ppo34-A.bin    V35 -> V36, all 7 weights, history, lock, optimizer, Octa .rbt and second startup OK
+gru34-A.bin    V35 -> V36, all 7 weights, history, lock, optimizer, Octa .rbt and second startup OK

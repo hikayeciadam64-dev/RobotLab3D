@@ -1,0 +1,178 @@
+<mujoco>
+  <compiler angle="radian" />
+  <option timestep="0.004" integrator="implicitfast" iterations="22" gravity="0 0 -9.81" />
+  <default>
+    <geom friction="1.1 .01 .001" contype="2" conaffinity="1" solref=".012 1" />
+    <joint damping=".6" armature=".018" />
+  </default>
+  <worldbody>
+    <geom name="ground" type="plane" size="0 0 .1" contype="1" conaffinity="30" />
+    <geom name="rail_end" type="box" pos="0 108.55 1.5" size="6.8 .25 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_back" type="box" pos="0 -6.55 1.5" size="6.8 .25 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_east" type="box" pos="6.55 51 1.5" size=".25 57.8 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_west" type="box" pos="-6.55 51 1.5" size=".25 57.8 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <body pos="-1.25 0 0.62">
+      <freejoint />
+      <geom type="box" name="1_torso0" pos="0 -0.3 -.025" size="0.225000 0.155000 0.180000" mass="3.944" group="0" contype="4" conaffinity="27" />
+      <body pos="-0.18705 -0.32 0">
+        <joint name="1_limb0_0" axis="1 0 0" range="-1.5120000000000002 1.5904" />
+        <joint name="1_limb0_1" axis="0 1 0" range="-0.672 0.672" />
+        <joint name="1_limb0_twist" axis="0 0 1" range="-0.5376000000000001 0.5376000000000001" />
+        <geom name="1_upper0" type="capsule" fromto="0 0 0 0 0 -0.27" size="0.088704" mass="1.12" contype="4" conaffinity="27" />
+        <body pos="0 0 -0.27">
+          <joint name="1_limb0_2" axis="1 0 0" range="-2.3520000000000003 0.13440000000000002" />
+          <geom name="1_lower0" type="capsule" fromto="0 0 0 0 0 -0.153" size="0.07902719999999999" mass="0.7280000000000001" contype="4" conaffinity="27" />
+          <body pos="0 0 -0.153">
+            <joint name="1_hockPitch0" axis="1 0 0" range="-0.13440000000000002 1.9264000000000001" />
+            <geom type="capsule" name="1_hock0" size=".066" mass=".33" fromto="0 0 0 0 0 -0.117" contype="4" conaffinity="27" />
+            <body pos="0 0 -0.117">
+              <joint name="1_limb0_3" axis="1 0 0" range="-1.288 1.288" />
+              <joint name="1_limb0_side" axis="0 1 0" range="-0.3808000000000001 0.3808000000000001" />
+              <joint name="1_limb0_roll" axis="0 0 1" range="-0.42560000000000003 0.42560000000000003" />
+              <geom name="1_foot0" type="box" pos="0 .028 -.025" size="0.108 0.132192 0.05" mass="0.48" group="1" contype="4" conaffinity="27" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body pos="0.18705 -0.32 0">
+        <joint name="1_limb1_0" axis="1 0 0" range="-1.5120000000000002 1.5904" />
+        <joint name="1_limb1_1" axis="0 1 0" range="-0.672 0.672" />
+        <joint name="1_limb1_twist" axis="0 0 1" range="-0.5376000000000001 0.5376000000000001" />
+        <geom name="1_upper1" type="capsule" fromto="0 0 0 0 0 -0.27" size="0.088704" mass="1.12" contype="4" conaffinity="27" />
+        <body pos="0 0 -0.27">
+          <joint name="1_limb1_2" axis="1 0 0" range="-2.3520000000000003 0.13440000000000002" />
+          <geom name="1_lower1" type="capsule" fromto="0 0 0 0 0 -0.153" size="0.07902719999999999" mass="0.7280000000000001" contype="4" conaffinity="27" />
+          <body pos="0 0 -0.153">
+            <joint name="1_hockPitch1" axis="1 0 0" range="-0.13440000000000002 1.9264000000000001" />
+            <geom type="capsule" name="1_hock1" size=".066" mass=".33" fromto="0 0 0 0 0 -0.117" contype="4" conaffinity="27" />
+            <body pos="0 0 -0.117">
+              <joint name="1_limb1_3" axis="1 0 0" range="-1.288 1.288" />
+              <joint name="1_limb1_side" axis="0 1 0" range="-0.3808000000000001 0.3808000000000001" />
+              <joint name="1_limb1_roll" axis="0 0 1" range="-0.42560000000000003 0.42560000000000003" />
+              <geom name="1_foot1" type="box" pos="0 .028 -.025" size="0.108 0.132192 0.05" mass="0.48" group="1" contype="4" conaffinity="27" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body pos="0 -.15 0">
+        <joint name="1_spine1_0" axis="1 0 0" range="-0.5264 0.5264" />
+        <joint name="1_spine1_1" axis="0 1 0" range="-0.5264 0.5264" />
+        <joint name="1_spine1_2" axis="0 0 1" range="-0.5264 0.5264" />
+        <geom type="box" name="1_torso1" pos="0 0.145 -.025" size="0.218000 0.160000 0.166000" mass="3.712" group="2" contype="4" conaffinity="27" />
+        <body pos="0.000000 0.290000 0.000000">
+          <joint name="1_spine2_0" axis="1 0 0" range="-0.5264 0.5264" />
+          <joint name="1_spine2_1" axis="0 1 0" range="-0.5264 0.5264" />
+          <joint name="1_spine2_2" axis="0 0 1" range="-0.5264 0.5264" />
+          <geom type="box" name="1_torso2" pos="0 0.16 -.025" size="0.230000 0.170000 0.187000" mass="3.944" group="0" contype="4" conaffinity="27" />
+          <body pos="-0.18705 0.18 0">
+            <joint name="1_limb2_0" axis="1 0 0" range="-1.5120000000000002 1.5904" />
+            <joint name="1_limb2_1" axis="0 1 0" range="-0.672 0.672" />
+            <joint name="1_limb2_twist" axis="0 0 1" range="-0.5376000000000001 0.5376000000000001" />
+            <geom name="1_upper2" type="capsule" fromto="0 0 0 0 0 -0.27" size="0.088704" mass="1.12" contype="4" conaffinity="27" />
+            <body pos="0 0 -0.27">
+              <joint name="1_limb2_2" axis="1 0 0" range="-0.15680000000000002 2.2288" />
+              <geom name="1_lower2" type="capsule" fromto="0 0 0 0 0 -0.27" size="0.07902719999999999" mass="0.7280000000000001" contype="4" conaffinity="27" />
+              <body pos="0 0 -0.27">
+                <joint name="1_limb2_3" axis="1 0 0" range="-1.288 1.288" />
+                <joint name="1_limb2_side" axis="0 1 0" range="-0.3808000000000001 0.3808000000000001" />
+                <joint name="1_limb2_roll" axis="0 0 1" range="-0.42560000000000003 0.42560000000000003" />
+                <geom name="1_foot2" type="box" pos="0 .028 -.025" size="0.108 0.132192 0.05" mass="0.48" group="1" contype="4" conaffinity="27" />
+              </body>
+            </body>
+          </body>
+          <body pos="0.18705 0.18 0">
+            <joint name="1_limb3_0" axis="1 0 0" range="-1.5120000000000002 1.5904" />
+            <joint name="1_limb3_1" axis="0 1 0" range="-0.672 0.672" />
+            <joint name="1_limb3_twist" axis="0 0 1" range="-0.5376000000000001 0.5376000000000001" />
+            <geom name="1_upper3" type="capsule" fromto="0 0 0 0 0 -0.27" size="0.088704" mass="1.12" contype="4" conaffinity="27" />
+            <body pos="0 0 -0.27">
+              <joint name="1_limb3_2" axis="1 0 0" range="-0.15680000000000002 2.2288" />
+              <geom name="1_lower3" type="capsule" fromto="0 0 0 0 0 -0.27" size="0.07902719999999999" mass="0.7280000000000001" contype="4" conaffinity="27" />
+              <body pos="0 0 -0.27">
+                <joint name="1_limb3_3" axis="1 0 0" range="-1.288 1.288" />
+                <joint name="1_limb3_side" axis="0 1 0" range="-0.3808000000000001 0.3808000000000001" />
+                <joint name="1_limb3_roll" axis="0 0 1" range="-0.42560000000000003 0.42560000000000003" />
+                <geom name="1_foot3" type="box" pos="0 .028 -.025" size="0.108 0.132192 0.05" mass="0.48" group="1" contype="4" conaffinity="27" />
+              </body>
+            </body>
+          </body>
+          <body pos="0 .27 .10">
+            <joint name="1_neckPitch" axis="1 0 0" range="-0.6160000000000001 0.6160000000000001" />
+            <joint name="1_neckYaw" axis="0 0 1" range="-0.9520000000000001 0.9520000000000001" />
+            <joint name="1_neckSide" axis="0 1 0" range="-0.7280000000000001 0.7280000000000001" />
+            <geom name="1_head" type="box" pos="0.0 0.11000000000000004 0.07" size=".185 .165 .17" mass="1.3" group="0" contype="4" conaffinity="27" />
+            <geom name="1_nose" type="box" pos="0.0 0.33 0.01999999999999999" size=".115 .08 .076" mass="0.3" group="1" contype="4" conaffinity="27" />
+            <geom name="1_eye0" type="box" pos="-0.077 0.28099999999999997 0.10999999999999999" size=".031 .012 .042" mass="0.01" group="1" contype="4" conaffinity="27" />
+            <geom name="1_ear0" type="box" pos="-0.165 0.07 0.234" size=".042 .078 .09" mass="0.06" group="1" contype="4" conaffinity="27" />
+            <geom name="1_eye1" type="box" pos="0.077 0.28099999999999997 0.10999999999999999" size=".031 .012 .042" mass="0.01" group="1" contype="4" conaffinity="27" />
+            <geom name="1_ear1" type="box" pos="0.165 0.07 0.234" size=".042 .078 .09" mass="0.06" group="1" contype="4" conaffinity="27" />
+          </body>
+        </body>
+      </body>
+      <body pos="0 -.38 .06">
+        <joint name="1_tailYaw" axis="0 0 1" range="-1.12 1.12" />
+        <joint name="1_tailPitch" axis="1 0 0" range="-0.9520000000000001 1.2992000000000001" />
+        <geom name="1_tail" type="capsule" fromto="0 0 0 0 -.38 .22" size=".045" mass=".22" contype="4" conaffinity="27" />
+      </body>
+    </body>
+    </worldbody>
+  <actuator>
+    <position joint="1_limb0_0" kp="400.0640000000001" kv="17.202752" forcerange="-400.0640000000001 400.0640000000001" />
+    <position joint="1_limb0_1" kp="400.0640000000001" kv="17.202752" forcerange="-400.0640000000001 400.0640000000001" />
+    <position joint="1_limb0_2" kp="340.05440000000004" kv="14.6223392" forcerange="-340.05440000000004 340.05440000000004" />
+    <position joint="1_limb0_3" kp="304.04864000000003" kv="13.07409152" forcerange="-304.04864000000003 304.04864000000003" />
+    <position joint="1_limb1_0" kp="400.0640000000001" kv="17.202752" forcerange="-400.0640000000001 400.0640000000001" />
+    <position joint="1_limb1_1" kp="400.0640000000001" kv="17.202752" forcerange="-400.0640000000001 400.0640000000001" />
+    <position joint="1_limb1_2" kp="340.05440000000004" kv="14.6223392" forcerange="-340.05440000000004 340.05440000000004" />
+    <position joint="1_limb1_3" kp="304.04864000000003" kv="13.07409152" forcerange="-304.04864000000003 304.04864000000003" />
+    <position joint="1_limb2_0" kp="400.0640000000001" kv="17.202752" forcerange="-400.0640000000001 400.0640000000001" />
+    <position joint="1_limb2_1" kp="400.0640000000001" kv="17.202752" forcerange="-400.0640000000001 400.0640000000001" />
+    <position joint="1_limb2_2" kp="340.05440000000004" kv="14.6223392" forcerange="-340.05440000000004 340.05440000000004" />
+    <position joint="1_limb2_3" kp="304.04864000000003" kv="13.07409152" forcerange="-304.04864000000003 304.04864000000003" />
+    <position joint="1_limb3_0" kp="400.0640000000001" kv="17.202752" forcerange="-400.0640000000001 400.0640000000001" />
+    <position joint="1_limb3_1" kp="400.0640000000001" kv="17.202752" forcerange="-400.0640000000001 400.0640000000001" />
+    <position joint="1_limb3_2" kp="340.05440000000004" kv="14.6223392" forcerange="-340.05440000000004 340.05440000000004" />
+    <position joint="1_limb3_3" kp="304.04864000000003" kv="13.07409152" forcerange="-304.04864000000003 304.04864000000003" />
+    <position joint="1_spine1_0" kp="527.744" kv="22.692992" forcerange="-527.744 527.744" />
+    <position joint="1_spine1_1" kp="527.744" kv="22.692992" forcerange="-527.744 527.744" />
+    <position joint="1_spine1_2" kp="527.744" kv="22.692992" forcerange="-527.744 527.744" />
+    <position joint="1_spine2_0" kp="527.744" kv="22.692992" forcerange="-527.744 527.744" />
+    <position joint="1_spine2_1" kp="527.744" kv="22.692992" forcerange="-527.744 527.744" />
+    <position joint="1_spine2_2" kp="527.744" kv="22.692992" forcerange="-527.744 527.744" />
+    <position joint="1_neckPitch" kp="161.728" kv="6.954304" forcerange="-161.728 161.728" />
+    <position joint="1_neckYaw" kp="119.168" kv="5.124224" forcerange="-119.168 119.168" />
+    <position joint="1_tailYaw" kp="30.643200000000007" kv="1.3176576000000002" forcerange="-30.643200000000007 30.643200000000007" />
+    <position joint="1_limb0_twist" kp="200.64000000000001" kv="8.62752" forcerange="-200.64000000000001 200.64000000000001" />
+    <position joint="1_limb0_side" kp="53.2" kv="2.2876" forcerange="-53.2 53.2" />
+    <position joint="1_limb0_roll" kp="60.8" kv="2.6144" forcerange="-60.8 60.8" />
+    <position joint="1_limb1_twist" kp="200.64000000000001" kv="8.62752" forcerange="-200.64000000000001 200.64000000000001" />
+    <position joint="1_limb1_side" kp="53.2" kv="2.2876" forcerange="-53.2 53.2" />
+    <position joint="1_limb1_roll" kp="60.8" kv="2.6144" forcerange="-60.8 60.8" />
+    <position joint="1_limb2_twist" kp="200.64000000000001" kv="8.62752" forcerange="-200.64000000000001 200.64000000000001" />
+    <position joint="1_limb2_side" kp="53.2" kv="2.2876" forcerange="-53.2 53.2" />
+    <position joint="1_limb2_roll" kp="60.8" kv="2.6144" forcerange="-60.8 60.8" />
+    <position joint="1_limb3_twist" kp="200.64000000000001" kv="8.62752" forcerange="-200.64000000000001 200.64000000000001" />
+    <position joint="1_limb3_side" kp="53.2" kv="2.2876" forcerange="-53.2 53.2" />
+    <position joint="1_limb3_roll" kp="60.8" kv="2.6144" forcerange="-60.8 60.8" />
+    <position joint="1_hockPitch0" kp="174.8" kv="7.5164" forcerange="-174.8 174.8" />
+    <position joint="1_hockPitch1" kp="174.8" kv="7.5164" forcerange="-174.8 174.8" />
+    <position joint="1_tailPitch" kp="27.36" kv="1.17648" forcerange="-27.36 27.36" />
+    <position joint="1_neckSide" kp="98.8" kv="4.248399999999999" forcerange="-98.8 98.8" />
+    </actuator>
+  <contact>
+    <pair geom1="1_upper0" geom2="1_upper1" />
+    <pair geom1="1_lower0" geom2="1_lower1" />
+    <pair geom1="1_foot0" geom2="1_foot1" />
+    <pair geom1="1_upper2" geom2="1_upper3" />
+    <pair geom1="1_lower2" geom2="1_lower3" />
+    <pair geom1="1_foot2" geom2="1_foot3" />
+    <pair geom1="1_foot2" geom2="1_head" />
+    <pair geom1="1_foot2" geom2="1_torso0" />
+    <pair geom1="1_foot2" geom2="1_torso1" />
+    <pair geom1="1_foot2" geom2="1_torso2" />
+    <pair geom1="1_foot3" geom2="1_head" />
+    <pair geom1="1_foot3" geom2="1_torso0" />
+    <pair geom1="1_foot3" geom2="1_torso1" />
+    <pair geom1="1_foot3" geom2="1_torso2" />
+  </contact>
+</mujoco>

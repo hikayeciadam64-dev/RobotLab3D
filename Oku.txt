@@ -1,0 +1,97 @@
+ROBOT LAB 3D    /    V37    •    Windows x64
+
+V36 ÜZERİNE KURULUM
+Programı kaydedip kapat. ZIP içeriğini mevcut RobotLab3D.exe ile aynı klasöre çıkar ve aynı adlı dosyaları değiştir. Eski .bin ve .rbt dosyalarını yerinde bırak. RobotLab3D.exe dosyasını açıp önceki öğrenme seçeneğini kullan. Bu güncelleme önceki kurulumdaki mujoco.dll ve robot dosyalarını kullanır.
+
+PARÇA EDİTÖRÜ
+Esc → Robot atölyesi → Parça editörü. Üst sıradaki Taslağım, atölyede açık olan özel robottur. Yanındaki altı isim kurulu yarışçılardır. Bu ekranda yaptığın değişiklikler onay verene kadar taslakta tutulur.
+
+1. Örneğin Atlas’ı seç. Sağdaki üçgeni başının üzerine sürükleyip bırak. Kutu, yuvarlak, üçgen prizma ve silindir ekleyebilirsin. Bir şekle yalnızca tıklarsan seçili gövde parçasının üstüne yerleşir. Ekleri robotun başka bir uzvuna sürükleyebilirsin.
+2. Var olan bacak, kol, ayak veya gövdeye tıkla. Seçilen parçanın çevresi sarı olur. Ulaşamadığın parçaları sağdaki oklarla seç. Boyutlar ilk ölçünün yüzdesidir. Örneğin yalnızca bir üst bacağı %120 yaparsan o bacağın dizi ve ayağı da yer değiştirir. Sağ fare tuşuyla görünümü döndür. Tekerlekle yakınlaş.
+3. Eklediğin parçayı seç. Boyut, Konum ve Dönüş sekmelerinde kaydırıcıları veya – ve + düğmelerini kullan. Ölçüler milimetre, dönüşler derece, kütle gram cinsindendir. Konum ve dönüş bağlı uzvun yerel eksenlerine göredir. Yuvarlak parçanın üç çapı eşitse küre, farklıysa elipsoit olur. Silindirde çap ve yükseklik ayarlanır. Her ekin rengi ayrı seçilir.
+4. Kopyala, Sil ve Geri al ile düzenle. Geçerli robotta son 16 adımı geri alabilirsin. Robot değiştirdiğinde taslaklar korunur, geri alma listesi temizlenir. İlk gövdeye dön yalnızca seçtiğin robotun bu editördeki eklerini, boyut ayarlarını ve hazır robot renk değişikliğini kaldırır. Vazgeç tüm onaylanmamış düzenlemeleri kapatır.
+5. Hazır robotları kaydet ile değiştirdiğin tüm hazır robotları birlikte uygula. Atölyeyi Kapat ile piste dön. Özel robot için Taslağıma aktar ve atölyeden Parçaları uygula veya Piste ekle ve eğit düğmesine bas. Hem hazır robotu hem taslağı değiştirdiysen birleşik düğme hazır robotları kaydeder. Taslağı ayrıca atölyede onayla.
+
+FİZİK VE EĞİTİM
+Her robotta en fazla 24 ek parça olabilir. Her ek 5–3000 gramdır. Boyutları 10–1200 mm, konumu her eksende ±1500 mm, dönüşü ±180° arasında değişir. Ek, üzerine yerleştirildiği uzva sabitlenir. Kütle merkezini, ataleti, başka robotlarla ve zeminle çarpışmayı etkiler. Bağımsız motoru yoktur. Konum veya boyut değiştirirken ek parça ile uzuv arasında boşluk bırakabilirsin. Fizik motorundaki bağlantı korunur. Yüzeye tekrar oturtmak için parçayı sürükle.
+
+Hazır modellerin eklem ve motor düzeni korunur. Mevcut uzuvların boyutlarını genellikle %40–220 arasında ayarlayabilirsin. Ouroboros’ta halkaların kalınlığı, Sisyphos’ta dış kabuğun çapı değişir. İç ağırlıklar sabittir ve kabuk çapı en az %90 olabilir. Bir gövde parçasının boyutunu değiştirirsen ilk kütlesi korunur. Fiziksel ekler toplam ağırlığı artırır.
+
+Parça editöründen yapılan düzenlemeler, öğrenilmiş ağları, en iyi modeli, eğitim adımlarını, grafikleri ve kaydedilmiş yarış sonuçlarını korur. Hazır robotların düzenlemeleri seçtiğin öğrenme moduna kaydedilir. Tur yeniden başlar. Robot yeni dengesiyle farklı hareket edebilir. İlk gövdeye dönmek eğitimi geçmiş bir tarihe geri sarmaz. Özel robotun motorlu kol ve bacak sayısını değiştirmek için Uzuvlar sekmesini kullan. Özel robotun ana gövde ve ödül ayarlarını değiştirmen ayrı bir eğitim profili açabilir.
+
+EŞİT ŞERİTLER
+100 metrelik ana pistte her yarışçının 3 metre genişliğinde bir şeridi var. Altı hazır robotla toplam genişlik 18 metredir. Eklediğin her özel robotla dışa doğru bir şerit açılır. Sağ ve sol sırayla kullanılır. Dört özel robotla toplam genişlik 30 metreye ulaşır. Bir robotu çıkardığında kalan özel robotların şeritleri yeniden sıralanır.
+
+Başlangıç bölmeleri, çizgiler, bitiş, pist dışı ceza sınırı, bariyerler ve tribünler genişlikle birlikte değişir. Robotlar şerit değiştirebilir ve birbirlerine çarpabilir. Pist dışı cezası en dıştaki çizgi geçildiğinde başlar. Değişken başlangıçta birkaç santimetrelik sapma olabilir. Merkezden başlatmak için Laboratuvar ekranından Başlangıç sabit seçeneğini kullan.
+
+ROBOT ATÖLYESİ
+1. Menü → Robot atölyesi. Sol altta + Yeni ile boş bir şerit seç. Pistteki bir robotu düzenlemek için adına tıkla. Dört özel şerit dolduğunda Pistten al ile birini boşaltabilirsin. Bu işlem o robotun eğitimini saklar.
+2. Üstte Şablon oklarıyla başlangıç gövdesi seç. Nova ve Octa'nın yanında çift gövdeli Lynx, geniş duruşlu Manta, bacaksız Dune, iki bacaklı Iris, üç gövdeli Draco ve üç bacaklı Pico var. Bunlar hazır tasarımlardır. Hazır hareketler veya eğitilmiş ağırlıklar içermezler.
+3. Duruş sekmesinde bacak açıklığı, diz konumu, ayak tabanı uzunluğu ve genişliği, kol ve kuyruk açıları değişir. Etkisini görmek için ilgili uzuvdan en az bir tane ekle. Gövdeyi sürükleyerek döndür, tekerlekle yakınlaştır.
+4. Estetik sekmesinde 12 ana renk, 12 detay rengi, 5 desen, 5 göz stili, 5 aksesuar seçimi ve 4 uzuv görünümü var. Örneğin Lynx üzerinde çift şerit, keskin göz ve kulakları deneyebilirsin. Aksesuarlar yalnızca çizilir. Kütleleri ve çarpışma yüzeyleri yoktur. Pistteki bir robot için Görünümü uygula dediğinde tur, fizik ve eğitim korunur.
+5. Piste ekle ve eğit ile yeni robotu başlat. Seçili robotu değiştir düğmesi, mevcut özel robotun yerine taslağı koyar. Yeni bir tasarıma geçmek turu yeniden başlatır. Diğer yarışçıların öğrendikleri korunur. Sıfırla yalnızca atölyedeki taslağı geri alır.
+6. Laboratuvar → robotun adı → Sinir ağı ekranında bir motor satırına gelince parçayı, ekseni, hedef açıyı ve torku görebilirsin.
+
+TASARIMLAR VE EĞİTİM
+İsim en fazla 11 karakter olabilir. İngilizce harfler, rakam, kısa çizgi ve alt çizgi kullan. Kopyayı aynı yarışta bağımsız eğitmek için yeni ad ver. Adı, temel gövde, uzuv, eklem, duruş veya ödül ayarlarını değiştirdiğinde ayrı bir eğitim profili açılır. Aynı profili tekrar seçtiğinde önceki eğitim devam eder. Estetik sekmesi ve Parça editörü mevcut eğitim profilini kullanır.
+
+Kaydet düğmesi tasarımı uygulama klasörüne .rbt dosyası olarak yazar. Aç ile tasarımları sırayla gezebilir veya atölye penceresine .rbt dosyası bırakabilirsin. V34, V35 ve V36 tasarımları açılabilir. Yeni tasarımlar -v37.rbt ile biter. Bu dosyalar ağ ağırlığı içermez. Öğrenilmiş verileri de taşımak için uygulama klasörünün tamamını yedekle.
+
+Gövde 1–4 parçalı ve ek parçalar hariç ağırlığı 2–50 kg olabilir. 0–10 bacak, 0–6 kol ve 0–4 kuyruk seçebilirsin. Her omurga bağlantısının iki, bir kolun üç, her bacak ve kuyruğun iki ila dört motoru vardır. Toplam 1–41 motor gerekir. Motorlu uzuvların bağlantılarını program hesaplar. Parça editöründeki eklerin yerini sen belirlersin. Hazır 3B model aktarımı yoktur. Özel robot pistle, bariyerlerle ve diğer yarışçılarla çarpışır. Kendi uzuvları birbirinin içinden geçebilir. Her tasarımın dengeli veya hareket edebilir olması garanti edilmez.
+
+Program bu değerlerden MuJoCo gövdesini, eklemleri ve motorları oluşturur. Girdi sayısı 24 temel değer, her motor için açı ve açısal hız, her bacak için bir temas değerinden oluşur. Seçilen ağda 126 giriş alanı ve en fazla 41 motor kanalı vardır. Kullanılmayan girişler sıfırdır. Yalnızca gerçek motorlar için komut hesaplanır. Hareket dizisi verilmez. Tasarımın ağı, PPO güncellemeleri, rekoru ve geçmişi ayrıdır. Özel robot ilerleme aşamasından başlar. Pistin içinde ileri hareket ödül getirir. Geri gitmek, yanal kayma, pistten çıkmak ve motor çabası puan kaybettirebilir. Bacaklı modellerde dengede kalma ödülü ve yere düşme cezası vardır. Bacaksız modeller için zemine temas normaldir. Ayarlar başarı garantisi vermez.
+
+SISYPHOS
+Altıncı yarışçı, Atlas ile Kerberos arasındaki sarı küre. Kartına tıklayınca kabuk saydamlaşır. Kırmızı, mavi ve sarı ağırlıkları izleyebilirsin. Menü > Laboratuvar > Sisyphos > Sinir Ağı ekranında konumlar, komutlar ve kuvvetler görünür.
+
+İlk hâlinde 72 cm çaplı gövdede her biri 1,6 kg olan üç kütle bulunur. Ağ, dönen gövdeye bağlı üç ayrı raydaki hedefleri belirler. Her ağırlık merkezin iki yönüne de 22 cm gidebilir. İç motorların kuvvetleri, yer çekimi ve zemin teması gövdeyi hareket ettirir. Ağın kabuğu doğrudan döndüren bir komutu yoktur. Sıfırdan öğrenir. Puan ve bitiş, kürenin geometrik merkezinden hesaplanır. Yılan gibi ilerleme aşamasından başlar. Destek, gövdenin pistte zemine temas ettiği süre oranıdır. Düşme cezası yoktur. Geriye ve yana gitmek, pist dışına çıkmak ve eğitimde fazla enerji harcamak puan kaybettirir.
+
+Ağlarının eski giriş düzeni aynı kalır. Küreye çarpabilirler ama kürenin konumu için ayrı bir sensörleri yoktur.
+
+Ouroboros 2,5 m uzunluğunda, 12 parçalı bir robot. On bir bağlantının her birinde üç eksen var. Yılanın bağımsız ağı 33 eklem komutu ve bir kilit komutu üretir. Her komut eklem hedefini kendi sınırları içinde değiştirir. Baş ve kuyruk bağlantı noktaları 4 cm'den yakınsa ağın kapatma komutu fiziksel bir nokta bağlantısı kurabilir. Açma komutu kilidi çözer. Ağ uçların farkını, kilit durumunu ve 12 parçanın zemin temasını algılar. Kilitliyken üst kartta Kilitli yazar. Laboratuvarın Sinir Ağı ekranında uçların uzaklığı görülebilir.
+
+Hazır sürünme veya yuvarlanma hareketi yok. Halka olmanın özel ödülü yok. Kütle merkezinin pist yönünde ilerlemesi ödül getirir. Geri ve yana hareket, pist dışına çıkmak ve eğitimde motor çabası puan kaybettirir. Normal gövde teması düşüş sayılmaz. Bacaklı robotların denge aşaması bu gövdede atlanır. Yılan ilk olarak ilerleme, sonra hız aşamasında çalışır. Destek sütunu yılan için pistte en az bir parçanın yere değdiği sürenin oranıdır. Bunun karşılığında ayakta kalma ödülü verilmez. Diğer dört ağın giriş biçimi korundu. Yılanın fiziksel etkilerini hissederler ama doğrudan ayrı bir yılan konum sensörleri yoktur.
+
+KAYITLAR
+PPO ve PPO + GRU kayıtları birbirinden ayrıdır. V37, ana kayıtlar için ppo37-A/B.bin veya gru37-A/B.bin dosyalarını kullanır. Eski V34, V35 ve V36 ana kayıtlarını okuyabilir. Önceki ana kayıtların üzerine yazmaz. Özel tasarımlar için trained34 ve archive34 ile başlayan dosyalar kullanılmaya devam eder. Klasik.exe eski dört robot içindir. Atölyeyi RobotLab3D.exe üzerinden aç.
+
+PİST
+Alt çubukta tur süresini 1–240 saniye ve hareketi 0–100 arasında ayarla. Yeni süre sonraki turda uygulanır. Turu yeniden başlat ile hemen uygula. Kuş bakışı tüm pisti gösterir.
+Bir robotun kartına tıklayarak onu takip et. Aynı karta tekrar tıklayarak tümüne dön. Kamerayı fareyle sürükle, tekerlekle yakınlaş.
+Boşluk duraklatır. Hız düğmesi 1x, 2x, 4x, 8x, 16x ve 0,25x arasında geçer. İzleme hızı arka plandaki eğitim hızını belirlemez.
+İlk PPO güncellemesinden sonra Yarış açılır. Yarışta rekor modelleri kullanılır ve eğitim durur. Eğitime dön düğmesi öğrenmeyi sürdürür.
+Esc menüyü açar veya geri döner. Çıkmak için pencereyi kapat. Program normal çıkışta ve her 32 toplam güncellemede otomatik kaydeder.
+
+MENÜ
+Menüden Laboratuvar ve Robot atölyesi ekranlarına ulaşabilir veya piste dönebilirsin.
+Menü ve Laboratuvar açıkken pist bekler. Grafiklerde ve sinir ağı ekranında simülasyon önceki durumuna döner.
+Laboratuvarda bir robot seçerek gelişimini ve sinir ağını inceleyebilir veya onun eğitimini durdurabilirsin. Rekor izleme tüm aktif robotlar için geçerlidir ve arka planda eğitim sürer. Kaydet ve arşivle tüm aktif robotları birlikte kaydeder.
+
+AÇILIŞ
+1 • Standart PPO, 32 nöron. V37 kaydı yoksa önce ppo36, sonra ppo34, sonra ppo33, sonra ppo32, sonra ppo25, sonra ppo24 dosyalarını arar.
+2 • Hafızalı PPO + GRU. 128 nöronlu ilk katman ve 64 birimli GRU. V37 kaydı yoksa önce gru36, sonra gru34, sonra gru33, sonra gru32 ve gru27 dosyalarını arar. Her tur başında kısa süreli hafıza temizlenir. Öğrenilen ağırlıklar korunur. PPO güncellemelerinde 10 ardışık karar üzerinden geriye yayılım yapılır. Kararlar 40 ms aralıklıdır.
+Fareyle seç • Robot başına bir veya iki fizik ortamı. Enter ile başlat. Fareyle de seçim yapabilirsin. Seçimi değiştirmek için kaydedip yeniden aç.
+Her güncellemede her robot için dört deneme toplanır. İlk seçenekte denemeler sıralı, ikincisinde ikişer paralel yürür. Aktif robot sayısına göre 6–10 veya 12–20 eğitim ortamı kullanılır. Bir robotun kopyaları aynı ağı eğitir. Farklı robotlar veri paylaşmaz. Eğitim CPU üzerinde yürür. Kare hızı düşerse 6–10 ortam seçeneğini dene. Tek bir güncellemenin daha hızlı bitmesi daha iyi bir hareket öğrenileceğini garanti etmez.
+
+Arka plandaki tek robotlu denemeler PPO ağlarını eğitir. Ekrandaki yarışta tüm robotlar aynı fizik dünyasındadır. Görülen hareketler eğitim verisi olarak doğrudan kaydedilmez. Tur sayısı ile PPO güncelleme sayısı farklıdır.
+
+MENÜ  /  LABORATUVAR  /  DENEYLER
+Devam eden PPO güncellemesinin bitmesi beklenir. Ana eğitim deney sırasında durur. Ana yarışta çarpışmalar sürer. Deneylerde aynı robotun dört sürümü kendi fizik dünyasında, aynı koşullarda çalışır. Görüntüde yan yana yerleştirilirler ve birbirlerine çarpmazlar. Ortak pistteki konumlar deney verisi değildir. Deneyde hareket miktarı 100'e sabitlenir.
+
+1. ARŞİV YARIŞI
+Her robot ve mimari için ilk arşivdeki eğitim ağı ve en son 12 ek kopya tutulur. Her 250 PPO güncellemesinde ve Kaydet ve arşivle düğmesiyle arşiv alınır. Aynı güncelleme sayısı iki kez yazılmaz. V27 öncesinde kaydedilmemiş aşamalar yeniden üretilemez. Her şeridin − ve + düğmeleriyle kayıt, canlı eğitim ağı veya rekor modeli seç. İlk başta aynı model birden fazla şeritte olabilir. Arşiv yarışında öğrenme yoktur.
+
+2. BİLİMSEL DENEY
+Dört ayrı ağ deney tohumundan 1009 aralıklı tohumlarla sıfırdan başlar. Her seri başına 1, 5 veya 10 PPO güncellemesi seç. Her güncellemede dört adet 4 saniyelik deneyim toplanır. Ölçüm süresi eğitim süresinden ayrıdır. Tek seride devam düğmesi veya otomatik modla aynı ağları eğit. Ayarlara dönünce bu geçici ağlar bırakılır. CSV sonuçları kalır. Aynı ayar ve tohumla tekrarlamak karşılaştırma sağlar. Tek seri bilimsel üstünlük kanıtı değildir.
+
+3. GÖVDE EVRİMİ
+Her mimari, gövde ve deney tohumu için ayrı soy tutulur. İlk ebeveyn ana rekorun ağırlıklarını ve güncel gövdeyi kullanır. Sonraki nesiller önceki kazananla başlar. Bir ebeveyn sabit kalır. Üç çocuk ebeveynin ağırlıklarını alır. Bacakların dikey boyutu, gövde genişliği, ayak tabanı, gövde kütlesi, motor gücü ve eklem aralığı sınırlı rastgele değişir. Yılanda bu altı değişken boy, kalınlık, sürtünme, kütle, motor ve eklem aralığıdır. Kürede çap, kabuk kütlesi, sürtünme, yük kütlesi, motor ve ray aralığı değişir. Her çocuk bir PPO güncellemesi alır. En yüksek ortalama skorlu aday yeni ebeveyn olur. Gövde ve ağ birlikte değiştiği için gelişimin yalnızca anatomiye bağlı olduğu söylenemez. Aynı tohumla farklı zeminde aynı soy devam eder. Yeni bir soy için farklı tohum seç. Kazanan evo30 dosyasına yazılır. Ana kayıtlar bu süreçte değişmez.
+
+KOŞULLAR
+Pist, buz, çim, kum, 6 derece çıkış ve iniş, engebeli zemin ve engeller. Buz, çim ve kum sürtünme ve temas parametreleriyle yaklaşık modellenir. Kumda tane simülasyonu yoktur. Yokuşta pist koordinatlarına göre yer çekimi döner. Engel ve engebeler tohuma bağlı fiziksel kutulardır. Yer çekimi m/s², yan rüzgâr m/s cinsindendir. Rüzgâr MuJoCo'nun akışkan kuvvetlerini kullanır. İzleme hızı fizik adımını değiştirmez. Takip için kartlara tıkla. Ana piste dönmek için Ana pist düğmesini kullan. Hazır hareket eklenmez.
+
+SONUÇLAR
+Her seride bir düz başlangıç ve iki hafif yan sapmalı başlangıç vardır. RobotLab30.csv dosyasına her tamamlanan tekrarda dört satır eklenir. Sürekli modda dosya büyür. CSV yazılamıyorsa Excel'de açıksa kapat. Zaman damgası Unix saniyesidir. Mod ve zemin kodları menü sırasıyla 0'dan başlar. Gövde 0 insan, 1 köpek, 2 böcek, 3 serçe, 4 yılan, 5 küre ve 6–9 özel robotlardır. Gen sütunları başlangıç değerine göre çarpanlardır.
+Sonuçta düşüş ve bitiş sayıları üç tekrarın toplamıdır. Mesafe, mutlak mekanik iş ve skor ortalamadır. Hız toplam mesafenin toplam süreye oranıdır. Bacaklı gövdelerde skor mesafeye destek oranının 0,3 katını ekler. Her düşüşte 1,5, pist dışında biriken ceza ve her joule için 0,00005 düşer. Bitirene 100 artı kalan saniye kadar puan gelir. Bu seçim ölçütü ana PPO ödülünden ayrıdır.
+
+Linux üzerinde fizik ve kayıt testleri çalıştırıldı. Windows uygulaması derlendi ancak Windows üzerinde çalıştırılmadı. Kendinden imzalı uygulama için SmartScreen uyarısı çıkabilir.

@@ -1,0 +1,20 @@
+Fresh with V23 saves present, distinct random initial policies
+Insan direct actuator outputs 37, zero policy neutral even down and off center
+Kopek direct actuator outputs 41, zero policy neutral even down and off center
+Bocek direct actuator outputs 34, zero policy neutral even down and off center
+Serce direct actuator outputs 29, zero policy neutral even down and off center
+Update 1 (stage, champion test distance m, support) Insan 0 -0.000 0.99  Kopek 0 0.000 0.99  Bocek 0 -0.003 0.99  Serce 0 0.010 0.99  
+Update 5 (stage, champion test distance m, support) Insan 1 0.003 0.99  Kopek 1 0.000 0.99  Bocek 1 -0.002 0.99  Serce 1 0.012 0.99  
+Update 10 (stage, champion test distance m, support) Insan 1 0.003 0.99  Kopek 1 0.007 0.99  Bocek 1 -0.002 0.99  Serce 1 0.018 1.00  
+Update 15 (stage, champion test distance m, support) Insan 1 0.003 0.99  Kopek 1 0.007 0.99  Bocek 1 0.005 0.99  Serce 1 0.022 1.00  
+Update 20 (stage, champion test distance m, support) Insan 1 0.015 0.99  Kopek 1 0.007 0.99  Bocek 1 0.005 0.99  Serce 1 0.022 1.00  
+V24 reload and independent locks OK
+4 workers, PPO, load and save OK (349348 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+Lane centers OK
+Insan all four wall impacts OK
+Kopek all four wall impacts OK
+Bocek all four wall impacts OK
+Serce all four wall impacts OK

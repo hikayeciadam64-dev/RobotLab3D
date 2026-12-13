@@ -1,0 +1,12 @@
+ROBOT LAB 3D    /    V37
+Fizik ve öğrenme testleri MuJoCo 3.3.7 ile Linux üzerinde yapıldı. Arayüzün farklı pencere boyutlarındaki çizimleri ekran dışı OpenGL ve test yazı tipiyle kontrol edildi. Windows x64 uygulaması derlendi ve imzası yerel sertifikasıyla doğrulandı. Windows üzerinde açılış ve performans testi yapılmadı. Kendinden imzalı uygulama için SmartScreen uyarısı çıkabilir.
+
+KAYITLAR
+V36 kaynak koduyla hazırlanan örnek kayıtlar V37’ye aktarıldı. Altı hazır robot ve bir özel robot değiştirildi. PPO ve PPO + GRU için ağırlıklar, en iyi ağlar, optimizasyon değerleri, ders ilerlemesi, eğitim geçmişleri, dondurma ayarı ve sonuçlar bayt düzeyinde karşılaştırıldı. Yeniden açma, V36 ve V37 tasarımları, geçersiz bağlantıyı reddetme ve sonraki eğitim adımı test edildi. Önceki ana kayıtların SHA-256 değerleri aynı kaldı. Kişisel kayıtlar üzerinde test yapılmadı.
+
+PARÇALAR
+Her hazır robota 100’er gramlık dört farklı ek takıldı. Kütle artışı robot başına 400 gram oldu. Atlas’ta tek bacak uzatılınca o ayak 295,8 mm kaydı ve diğeri sabit kaldı. Ek tabanın zemin teması algılandı. Nova’da seçili ayağın 230 mm yer değiştirdiği doğrulandı.
+
+SINIRLAR VE ARAYÜZ
+10 robot, 240 ek parça, 341 motor ve 60 üçgen prizmayla ana pist, tekli denemeler, kayıt ve yeniden açma sınandı. Her iki öğrenme modunda da test tamamlandı. Bu ölçüm kare hızı garantisi vermez.
+Sekiz şablonda 24 ek sınırı uygulandı. Yedi sekmede fareyle seçim, yüzeye bırakma, renk, boyut, konum, dönüş, kopyalama, silme, geri alma ve ilk gövdeye dönme kontrolleri otomatik girdilerle sınandı. Önceki şerit, çarpışma ve estetik testleri de çalıştırıldı.

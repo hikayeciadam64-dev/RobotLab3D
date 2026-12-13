@@ -1,0 +1,61 @@
+Linux CPU, MuJoCo 3.3.7. Timings are local short trials, not Windows benchmarks.
+4 workers, PPO, load and save OK (365380 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+Lane centers OK
+Insan all four wall impacts OK
+Kopek all four wall impacts OK
+Bocek all four wall impacts OK
+Serce all four wall impacts OK
+4 workers, PPO, load and save OK (3599172 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+Lane centers OK
+Insan all four wall impacts OK
+Kopek all four wall impacts OK
+Bocek all four wall impacts OK
+Serce all four wall impacts OK
+Standard: V25 loaded
+4 concurrent environments: 0.672 seconds
+8 concurrent environments: 0.561 seconds
+Identical training result with 4 and 8 environments
+Telemetry finite. Reset clears episodic state.
+block 0 derivative 0.00527482 numerical 0.00527439
+block 1 derivative -0.00106952 numerical -0.00106947
+block 2 derivative -0.00022949 numerical -0.00022879
+block 3 derivative -0.00753091 numerical -0.00753067
+block 4 derivative 1.00000000 numerical 1.00000000
+4 concurrent environments: 0.648 seconds
+8 concurrent environments: 0.551 seconds
+Identical training result with 4 and 8 environments
+Telemetry finite. Reset clears episodic state.
+Standard: V25 loaded
+4 concurrent environments: 0.675 seconds
+8 concurrent environments: 0.507 seconds
+Identical training result with 4 and 8 environments
+Telemetry finite. Reset clears episodic state.
+block 0 derivative 0.00527482 numerical 0.00527439
+block 1 derivative -0.00106952 numerical -0.00106947
+block 2 derivative -0.00022949 numerical -0.00022879
+block 3 derivative -0.00753091 numerical -0.00753067
+block 4 derivative 1.00000000 numerical 1.00000000
+4 concurrent environments: 0.653 seconds
+8 concurrent environments: 0.470 seconds
+Identical training result with 4 and 8 environments
+Telemetry finite. Reset clears episodic state.
+Standard: V25 loaded
+4 concurrent environments: 0.642 seconds
+8 concurrent environments: 0.480 seconds
+Identical training result with 4 and 8 environments
+Telemetry finite. Reset clears episodic state.
+block 0 derivative 0.00527482 numerical 0.00527439
+block 1 derivative -0.00106952 numerical -0.00106947
+block 2 derivative -0.00022949 numerical -0.00022879
+block 3 derivative -0.00753091 numerical -0.00753067
+block 4 derivative 1.00000000 numerical 1.00000000
+4 concurrent environments: 0.689 seconds
+8 concurrent environments: 0.495 seconds
+Identical training result with 4 and 8 environments
+Telemetry finite. Reset clears episodic state.

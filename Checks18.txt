@@ -1,0 +1,25 @@
+Old update 160, lane spacing 2.50 m
+30s trial 0, contacts 0
+Insan forward 16.15 m lateral -0.45 m support changes 102 floor 0.000 s
+Kus forward 14.29 m lateral -0.82 m support changes 67 floor 0.000 s
+30s trial 1, contacts 0
+Insan forward 16.15 m lateral -0.48 m support changes 102 floor 0.000 s
+Kus forward 14.29 m lateral -0.85 m support changes 67 floor 0.000 s
+30s trial 2, contacts 0
+Insan forward 16.15 m lateral -0.43 m support changes 102 floor 0.000 s
+Kus forward 14.29 m lateral -0.79 m support changes 67 floor 0.000 s
+4 workers, PPO, load and save OK (698360 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+V15 migration: matching live and champion weights for all 4 robots
+Frozen beetle: all optimizer, policy and recovery bytes preserved
+Insan support 1.00 body weights, COM offset 0.007 -0.051
+Kopek support 0.48 body weights, COM offset 0.004 0.304
+Kus support 1.00 body weights, COM offset 0.012 -0.001
+50-race history rollover OK
+Lane centers OK
+Insan all four wall impacts OK
+Kopek all four wall impacts OK
+Bocek all four wall impacts OK
+Kus all four wall impacts OK

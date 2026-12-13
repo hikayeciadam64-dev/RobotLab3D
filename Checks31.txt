@@ -1,0 +1,19 @@
+MuJoCo 3.3.7 / Linux / PPO
+32 physical variants and snapshots OK
+13 snapshot ring preserved first and newest
+Archive replay, seeded PPO, evolution, reload, standard state isolation and resume OK
+37 RobotLab30.csv
+GRU
+32 physical variants and snapshots OK
+13 snapshot ring preserved first and newest
+Archive replay, seeded PPO, evolution, reload, standard state isolation and resume OK
+37 RobotLab30.csv
+4 workers, PPO, load and save OK (365380 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+Lane centers OK
+Insan all four wall impacts OK
+Kopek all four wall impacts OK
+Bocek all four wall impacts OK
+Serce all four wall impacts OK

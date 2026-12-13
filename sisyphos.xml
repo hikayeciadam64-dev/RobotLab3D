@@ -1,0 +1,37 @@
+<mujoco>
+  <compiler angle="radian" />
+  <option timestep="0.004" integrator="implicitfast" iterations="22" gravity="0 0 -9.81" />
+  <default>
+    <geom friction="1.1 .01 .001" contype="2" conaffinity="1" solref=".012 1" />
+    <joint damping=".6" armature=".018" />
+  </default>
+  <worldbody>
+    <geom name="ground" type="plane" size="0 0 .1" contype="1" conaffinity="126" />
+    <geom name="rail_end" type="box" pos="0 108.55 1.5" size="6.8 .25 1.6" contype="1" conaffinity="126" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_back" type="box" pos="0 -6.55 1.5" size="6.8 .25 1.6" contype="1" conaffinity="126" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_east" type="box" pos="6.55 51 1.5" size=".25 57.8 1.6" contype="1" conaffinity="126" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_west" type="box" pos="-6.55 51 1.5" size=".25 57.8 1.6" contype="1" conaffinity="126" friction=".55 .01 .001" solref=".009 1" />
+    <body name="sys" pos="-2.5 0 .362">
+      <freejoint />
+      <inertial pos="0 0 0" mass="2" diaginertia=".1728 .1728 .1728" />
+      <geom name="5_shell" type="sphere" size=".36" friction="1 .004 .003" condim="6" contype="64" conaffinity="63" />
+      <body name="carriageX" pos="0 .069 -.069">
+        <joint name="railX" type="slide" axis="1 0 0" range="-.22 .22" damping="1.8" armature=".025" />
+        <geom name="5_massX" type="sphere" size=".055" mass="1.6" contype="0" conaffinity="0" />
+      </body>
+      <body name="carriageY" pos="-.069 0 .069">
+        <joint name="railY" type="slide" axis="0 1 0" range="-.22 .22" damping="1.8" armature=".025" />
+        <geom name="5_massY" type="sphere" size=".055" mass="1.6" contype="0" conaffinity="0" />
+      </body>
+      <body name="carriageZ" pos=".069 -.069 0">
+        <joint name="railZ" type="slide" axis="0 0 1" range="-.22 .22" damping="1.8" armature=".025" />
+        <geom name="5_massZ" type="sphere" size=".055" mass="1.6" contype="0" conaffinity="0" />
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position joint="railX" kp="480" kv="36" forcerange="-105 105" />
+    <position joint="railY" kp="480" kv="36" forcerange="-105 105" />
+    <position joint="railZ" kp="480" kv="36" forcerange="-105 105" />
+  </actuator>
+</mujoco>

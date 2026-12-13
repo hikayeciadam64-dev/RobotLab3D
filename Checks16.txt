@@ -1,0 +1,10 @@
+4 workers, PPO, load and save OK (698360 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+V15 migration: matching live and champion weights for all 4 robots
+Frozen beetle: all optimizer, policy and recovery bytes preserved
+Insan support 1.00 body weights, COM offset 0.007 -0.052
+Kopek support 0.47 body weights, COM offset -0.001 0.313
+Kus support 1.00 body weights, COM offset 0.012 -0.001
+50-race history rollover OK

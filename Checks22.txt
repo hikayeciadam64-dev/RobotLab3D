@@ -1,0 +1,23 @@
+V21 all locked -> only beetle running. PPO 40 to 44
+Policy changed, other robots unchanged. Manual lock survived reload.
+Synthetic timing: 26s beats 27s. Dirty finish rejected. Interpolation OK.
+Near-line fixture: trial stops at finish, later samples masked.
+4 workers, PPO, load and save OK (698360 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+V15 migration: matching live and champion weights for the 3 retained robots
+Frozen beetle: all optimizer, policy and recovery bytes preserved
+Insan support 1.00 body weights, COM offset 0.007 -0.051
+Kopek support 0.48 body weights, COM offset 0.005 0.303
+Serce support 1.00 body weights, COM offset -0.000 -0.003
+50-race history rollover OK
+Lane centers OK
+Insan all four wall impacts OK
+Kopek all four wall impacts OK
+Bocek all four wall impacts OK
+Serce all four wall impacts OK
+Insan rise 0.092m flight 0.216s upright 1 rest 0
+Kopek rise 0.109m flight 0.244s upright 1 rest 0
+Bocek rise 0.155m flight 0.316s upright 1 rest 0
+Serce rise 0.098m flight 0.236s upright 1 rest 0

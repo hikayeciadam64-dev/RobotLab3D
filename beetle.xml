@@ -1,0 +1,143 @@
+<mujoco>
+  <compiler angle="radian" />
+  <option timestep="0.004" integrator="implicitfast" iterations="22" gravity="0 0 -9.81" />
+  <default>
+    <geom friction="1.1 .01 .001" contype="2" conaffinity="1" solref=".012 1" />
+    <joint damping=".6" armature=".018" />
+  </default>
+  <worldbody>
+    <geom name="ground" type="plane" size="0 0 .1" contype="1" conaffinity="30" />
+    <geom name="rail_end" type="box" pos="0 108.55 1.5" size="6.8 .25 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_back" type="box" pos="0 -6.55 1.5" size="6.8 .25 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_east" type="box" pos="6.55 51 1.5" size=".25 57.8 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <geom name="rail_west" type="box" pos="-6.55 51 1.5" size=".25 57.8 1.6" contype="1" conaffinity="30" friction=".55 .01 .001" solref=".009 1" />
+    <body pos="1.25 0 .407">
+      <freejoint />
+      <geom name="2_torso0" pos="0 0 0" size=".245 .43 .117" type="box" mass="5" group="0" contype="8" conaffinity="23" />
+      <geom name="2_torso1" pos="0 -.12 .119" size=".204 .245 .051" type="box" mass="1" group="2" contype="8" conaffinity="23" />
+      <geom name="2_head" pos="0 .477 .025" size=".17 .12 .108" type="box" mass="0.5" group="0" contype="8" conaffinity="23" />
+      <body pos="-0.215 -0.315 0">
+        <joint name="2_Hip0Z" axis="0 0 1" range="-1.2 1.2" />
+        <joint name="2_Hip0Y" axis="0 1 0" range="-1.2 1.2" />
+        <joint name="2_Hip0X" axis="1 0 0" range="-1.2 1.2" />
+        <geom name="2_upper0" fromto="0 0 0 -0.32 0 .1" size="0.058" type="capsule" mass="0.45" group="0" contype="8" conaffinity="23" />
+        <body pos="-0.32 0 .1">
+          <joint name="2_Knee0Y" axis="0 1 0" range="-1.35 1.35" />
+          <joint name="2_Knee0X" axis="1 0 0" range="-1.35 1.35" />
+          <geom name="2_lower0" fromto="0 0 0 -0.145 0 -.44" size="0.043" type="capsule" mass="0.32" group="2" contype="8" conaffinity="23" />
+          <geom name="2_foot0" pos="-0.145 0 -.445" size=".066 .087 .058" type="box" mass="0.17" group="1" contype="8" conaffinity="23" />
+        </body>
+      </body>
+      <body pos="0.215 -0.315 0">
+        <joint name="2_Hip1Z" axis="0 0 1" range="-1.2 1.2" />
+        <joint name="2_Hip1Y" axis="0 1 0" range="-1.2 1.2" />
+        <joint name="2_Hip1X" axis="1 0 0" range="-1.2 1.2" />
+        <geom name="2_upper1" fromto="0 0 0 0.32 0 .1" size="0.058" type="capsule" mass="0.45" group="0" contype="8" conaffinity="23" />
+        <body pos="0.32 0 .1">
+          <joint name="2_Knee1Y" axis="0 1 0" range="-1.35 1.35" />
+          <joint name="2_Knee1X" axis="1 0 0" range="-1.35 1.35" />
+          <geom name="2_lower1" fromto="0 0 0 0.145 0 -.44" size="0.043" type="capsule" mass="0.32" group="2" contype="8" conaffinity="23" />
+          <geom name="2_foot1" pos="0.145 0 -.445" size=".066 .087 .058" type="box" mass="0.17" group="1" contype="8" conaffinity="23" />
+        </body>
+      </body>
+      <body pos="-0.215 0.0 0">
+        <joint name="2_Hip2Z" axis="0 0 1" range="-1.2 1.2" />
+        <joint name="2_Hip2Y" axis="0 1 0" range="-1.2 1.2" />
+        <joint name="2_Hip2X" axis="1 0 0" range="-1.2 1.2" />
+        <geom name="2_upper2" fromto="0 0 0 -0.32 0 .1" size="0.058" type="capsule" mass="0.45" group="0" contype="8" conaffinity="23" />
+        <body pos="-0.32 0 .1">
+          <joint name="2_Knee2Y" axis="0 1 0" range="-1.35 1.35" />
+          <joint name="2_Knee2X" axis="1 0 0" range="-1.35 1.35" />
+          <geom name="2_lower2" fromto="0 0 0 -0.145 0 -.44" size="0.043" type="capsule" mass="0.32" group="2" contype="8" conaffinity="23" />
+          <geom name="2_foot2" pos="-0.145 0 -.445" size=".066 .087 .058" type="box" mass="0.17" group="1" contype="8" conaffinity="23" />
+        </body>
+      </body>
+      <body pos="0.215 0.0 0">
+        <joint name="2_Hip3Z" axis="0 0 1" range="-1.2 1.2" />
+        <joint name="2_Hip3Y" axis="0 1 0" range="-1.2 1.2" />
+        <joint name="2_Hip3X" axis="1 0 0" range="-1.2 1.2" />
+        <geom name="2_upper3" fromto="0 0 0 0.32 0 .1" size="0.058" type="capsule" mass="0.45" group="0" contype="8" conaffinity="23" />
+        <body pos="0.32 0 .1">
+          <joint name="2_Knee3Y" axis="0 1 0" range="-1.35 1.35" />
+          <joint name="2_Knee3X" axis="1 0 0" range="-1.35 1.35" />
+          <geom name="2_lower3" fromto="0 0 0 0.145 0 -.44" size="0.043" type="capsule" mass="0.32" group="2" contype="8" conaffinity="23" />
+          <geom name="2_foot3" pos="0.145 0 -.445" size=".066 .087 .058" type="box" mass="0.17" group="1" contype="8" conaffinity="23" />
+        </body>
+      </body>
+      <body pos="-0.215 0.315 0">
+        <joint name="2_Hip4Z" axis="0 0 1" range="-1.2 1.2" />
+        <joint name="2_Hip4Y" axis="0 1 0" range="-1.2 1.2" />
+        <joint name="2_Hip4X" axis="1 0 0" range="-1.2 1.2" />
+        <geom name="2_upper4" fromto="0 0 0 -0.32 0 .1" size="0.058" type="capsule" mass="0.45" group="0" contype="8" conaffinity="23" />
+        <body pos="-0.32 0 .1">
+          <joint name="2_Knee4Y" axis="0 1 0" range="-1.35 1.35" />
+          <joint name="2_Knee4X" axis="1 0 0" range="-1.35 1.35" />
+          <geom name="2_lower4" fromto="0 0 0 -0.145 0 -.44" size="0.043" type="capsule" mass="0.32" group="2" contype="8" conaffinity="23" />
+          <geom name="2_foot4" pos="-0.145 0 -.445" size=".066 .087 .058" type="box" mass="0.17" group="1" contype="8" conaffinity="23" />
+        </body>
+      </body>
+      <body pos="0.215 0.315 0">
+        <joint name="2_Hip5Z" axis="0 0 1" range="-1.2 1.2" />
+        <joint name="2_Hip5Y" axis="0 1 0" range="-1.2 1.2" />
+        <joint name="2_Hip5X" axis="1 0 0" range="-1.2 1.2" />
+        <geom name="2_upper5" fromto="0 0 0 0.32 0 .1" size="0.058" type="capsule" mass="0.45" group="0" contype="8" conaffinity="23" />
+        <body pos="0.32 0 .1">
+          <joint name="2_Knee5Y" axis="0 1 0" range="-1.35 1.35" />
+          <joint name="2_Knee5X" axis="1 0 0" range="-1.35 1.35" />
+          <geom name="2_lower5" fromto="0 0 0 0.145 0 -.44" size="0.043" type="capsule" mass="0.32" group="2" contype="8" conaffinity="23" />
+          <geom name="2_foot5" pos="0.145 0 -.445" size=".066 .087 .058" type="box" mass="0.17" group="1" contype="8" conaffinity="23" />
+        </body>
+      </body>
+      <body pos="-0.105 .525 .084">
+        <joint name="2_Horn-1X" axis="1 0 0" range="-0.7 0.7" />
+        <joint name="2_Horn-1Z" axis="0 0 1" range="-0.7 0.7" />
+        <geom name="2_horn-1" fromto="0 0 0 -0.09 .193 .22" size="0.016" type="capsule" mass="0.03" group="1" contype="8" conaffinity="23" />
+      </body>
+      <geom name="2_eye-1" pos="-0.082 .602 .042" size=".034 .016 .042" type="box" mass="0.02" group="1" contype="8" conaffinity="23" />
+      <body pos="0.105 .525 .084">
+        <joint name="2_Horn1X" axis="1 0 0" range="-0.7 0.7" />
+        <joint name="2_Horn1Z" axis="0 0 1" range="-0.7 0.7" />
+        <geom name="2_horn1" fromto="0 0 0 0.09 .193 .22" size="0.016" type="capsule" mass="0.03" group="1" contype="8" conaffinity="23" />
+      </body>
+      <geom name="2_eye1" pos="0.082 .602 .042" size=".034 .016 .042" type="box" mass="0.02" group="1" contype="8" conaffinity="23" />
+    </body>
+    </worldbody>
+  <actuator>
+    <position joint="2_Hip0Z" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip0Y" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip0X" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Knee0Y" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Knee0X" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Hip1Z" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip1Y" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip1X" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Knee1Y" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Knee1X" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Hip2Z" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip2Y" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip2X" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Knee2Y" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Knee2X" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Hip3Z" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip3Y" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip3X" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Knee3Y" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Knee3X" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Hip4Z" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip4Y" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip4X" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Knee4Y" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Knee4X" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Hip5Z" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip5Y" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Hip5X" kp="95" kv="4.9399999999999995" forcerange="-95 95" />
+    <position joint="2_Knee5Y" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Knee5X" kp="80" kv="4.16" forcerange="-80 80" />
+    <position joint="2_Horn-1X" kp="10" kv="0.52" forcerange="-10 10" />
+    <position joint="2_Horn-1Z" kp="10" kv="0.52" forcerange="-10 10" />
+    <position joint="2_Horn1X" kp="10" kv="0.52" forcerange="-10 10" />
+    <position joint="2_Horn1Z" kp="10" kv="0.52" forcerange="-10 10" />
+    </actuator>
+  <contact>
+    </contact>
+</mujoco>

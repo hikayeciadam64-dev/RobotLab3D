@@ -1,0 +1,57 @@
+MuJoCo 3.3.7 Linux x86_64, test21.c V20 migration
+Independent leg delay and single support OK
+0 -> 0  pass 1  0.003m  support 0.99
+Arena stage 0 4s 0.003 m 0 hops floor 0.000 s
+0 -> 0  pass 2  0.003m  support 0.99
+0 -> 1  pass 0  0.003m  support 0.99
+Arena stage 1 4s 1.511 m 5 hops floor 0.000 s
+1 -> 1  pass 1  1.511m  support 0.65
+1 -> 1  pass 2  1.438m  support 0.64
+1 -> 2  pass 0  1.438m  support 0.64
+Arena stage 2 4s 1.750 m 6 hops floor 0.000 s
+2 -> 2  pass 0  1.750m  support 0.59
+2 -> 2  pass 0  1.750m  support 0.59
+2 -> 2  pass 0  1.750m  support 0.59
+2 -> 2  pass 0  1.750m  support 0.59
+2 -> 2  pass 0  2.721m  support 0.58
+2 -> 2  pass 0  2.722m  support 0.58
+Arena stage 2 30s 5.143 m 15 hops floor 19.088 s
+Other learners unchanged; V21 reload OK
+Fresh seed 999
+Independent leg delay and single support OK
+0 -> 0  pass 1  0.003m  support 0.99
+Arena stage 0 4s 0.003 m 0 hops floor 0.000 s
+0 -> 0  pass 2  0.003m  support 0.99
+0 -> 1  pass 0  0.003m  support 0.99
+Arena stage 1 4s 1.514 m 5 hops floor 0.000 s
+1 -> 1  pass 1  1.514m  support 0.67
+1 -> 1  pass 2  1.567m  support 0.65
+1 -> 2  pass 0  1.567m  support 0.65
+Arena stage 2 4s 1.489 m 5 hops floor 0.000 s
+2 -> 2  pass 0  1.489m  support 0.64
+2 -> 2  pass 0  1.489m  support 0.64
+2 -> 2  pass 0  1.489m  support 0.64
+2 -> 2  pass 0  1.489m  support 0.64
+2 -> 2  pass 0  2.657m  support 0.60
+2 -> 2  pass 0  2.657m  support 0.60
+Arena stage 2 30s 15.881 m 48 hops floor 0.000 s
+Other learners unchanged; V21 reload OK
+4 workers, PPO, load and save OK (698360 bytes)
+damaged latest slot -> previous model restored OK
+race did not modify training state OK
+Fixed test identical; variable start and live exploration changed trajectories OK
+V15 migration: matching live and champion weights for the 3 retained robots
+Frozen beetle: all optimizer, policy and recovery bytes preserved
+Insan support 1.00 body weights, COM offset 0.007 -0.051
+Kopek support 0.48 body weights, COM offset 0.005 0.303
+Serce support 1.00 body weights, COM offset -0.000 -0.003
+50-race history rollover OK
+Lane centers OK
+Insan all four wall impacts OK
+Kopek all four wall impacts OK
+Bocek all four wall impacts OK
+Serce all four wall impacts OK
+Insan rise 0.092m flight 0.216s upright 1 rest 0
+Kopek rise 0.109m flight 0.244s upright 1 rest 0
+Bocek rise 0.155m flight 0.316s upright 1 rest 0
+Serce rise 0.098m flight 0.236s upright 1 rest 0

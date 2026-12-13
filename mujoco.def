@@ -1,0 +1,11 @@
+LIBRARY mujoco.dll
+EXPORTS
+mj_loadXML
+mj_makeData
+mj_resetData
+mj_forward
+mj_step
+mj_deleteModel
+mj_deleteData
+mj_id2name
+mj_contactForce

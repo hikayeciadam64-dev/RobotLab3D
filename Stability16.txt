@@ -1,0 +1,4 @@
+Insan PPO 40 mean10s 2.08 m clean 10/10
+Kopek PPO 40 mean10s 1.52 m clean 10/10
+Bocek PPO 40 mean10s 0.05 m clean 10/10
+Kus PPO 40 mean10s 1.76 m clean 10/10
